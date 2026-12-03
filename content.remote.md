@@ -9,11 +9,11 @@
 &nbsp;
 
 ```html
-embed:timeline
-source:j215-project-timeline-2026-12-03.json
-height:650
-caption:timeline
-credit:group
+embed: timeline
+source: j215-project-timeline-2026-12-03.json
+height: 650
+caption: timeline
+credit: group
 ```
 
 &nbsp;
