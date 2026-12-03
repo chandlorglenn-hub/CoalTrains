@@ -1,0 +1,310 @@
+{
+  "events": [
+    {
+      "unique_id": "trump-commits-75-million-to-the-west-gateway-pro",
+      "group": "Federal Govt.",
+      "start_date": {
+        "day": 4,
+        "year": 2026,
+        "month": 6
+      },
+      "end_date": {
+        "day": 4,
+        "year": 2026,
+        "month": 6
+      },
+      "text": {
+        "text": "<p>The Trump Administration announces a $700 million investment across 13 coal plants in 10 states and a new export terminal in Oakland, California. This investment follows Executive Order 14241 in 2025, which resulted in major rollbacks of coal regulation.</p><hr><blockquote><p>\"Today we're taking historic action to bring down the price of energy and the cost of living for all Americans with the power of clean, beautiful coal,\" Trump said.</p></blockquote><p></p>",
+        "headline": "Trump commits $75 million to the West Gateway Project"
+      },
+      "media": {
+        "url": "<iframe title=\"\" aria-label=\"Symbol map\" id=\"datawrapper-chart-k7a7s\" src=\"https://datawrapper.dwcdn.net/k7a7s/1/\" scrolling=\"no\" frameborder=\"0\" style=\"width: 0; min-width: 100% !important; border: none;\" height=\"410\" data-external=\"1\"></iframe><script type=\"text/javascript\">(function(){function e(){window.addEventListener(`message`,function(e){if(e.data[`datawrapper-height`]!==void 0){var t=document.querySelectorAll(`iframe`);for(var n in e.data[`datawrapper-height`])for(var r=0,i;i=t[r];r++)if(i.contentWindow===e.source){var a=e.data[`datawrapper-height`][n]+`px`;i.style.height=a}}})}e()})();</script>"
+      }
+    },
+    {
+      "unique_id": "assemblymember-mia-bonta-introduces-bill-requiri",
+      "start_date": {
+        "day": 15,
+        "year": 2026,
+        "month": 6
+      },
+      "end_date": {
+        "day": 15,
+        "year": 2026,
+        "month": 6
+      },
+      "text": {
+        "text": "Assemblymember Mia Bonta introduces the Community First Coal Review Act, or AB40. The bill would require large-scale coal terminals with capacity to handle, store, and export 5 million tons to have an Environmental Impact Report. Bonta is a member of the California Senate and represents the 18th Assembly District, which consists of most of Oakland, Alameda, and Emeryville.",
+        "headline": "Assemblymember Mia Bonta introduces bill requiring environmental review of large coal terminals"
+      },
+      "media": {
+        "url": "<a data-flickr-embed=\"true\" href=\"https://bonta.asmdc.org/press-releases/20260615-asm-mia-bonta-introduces-ab-40-require-full-environmental-review-large\"><img src=\"https://live.staticflickr.com/65535/55679866945_1f5ceffaf2_b.jpg\" width=\"819\" height=\"1024\" alt=\"AB40 Intro\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+        "caption": "<p>A preview of AB40. </p>"
+      }
+    },
+    {
+      "unique_id": "richmond-adopts-resolution-opposing-coal-facilit",
+      "group": "Local Govt.",
+      "start_date": {
+        "day": 28,
+        "year": 2026,
+        "month": 7
+      },
+      "end_date": {
+        "day": 28,
+        "year": 2026,
+        "month": 7
+      },
+      "text": {
+        "text": "<p>The City Council of Richmond passes and adopts Resolution No. 128-26, opposing facilities that handle coal and petcoke, a crude oil byproduct, in the San Francisco Bay Area. The resolution also urges the Bay Area Air District to conduct a stringent, comprehensive environmental review of the proposed OBOT facility.</p><hr><blockquote><p>\"The transit routes for uncovered coal trains run immediately alongside the San Francisco Bay, its estuary system, and its key tributaries, presenting an immediate threat of toxic deposition into navigable waters. Such deposition would directly undermine regional investments in water quality and habitat restoration.\"</p></blockquote><p></p>",
+        "headline": "Richmond adopts resolution opposing coal facilities and urging review of terminal"
+      },
+      "media": {
+        "alt": "A preview of City of Richmond's Resolution No. 128-26 adopted in July 2026.",
+        "url": "<a data-flickr-embed=\"true\" href=\"https://www.ci.richmond.ca.us/ArchiveCenter/ViewFile/Item/18108\"><img src=\"https://live.staticflickr.com/65535/55679460346_64d261be6a_b.jpg\" width=\"819\" height=\"1024\" alt=\"Richmond\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+        "caption": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.ci.richmond.ca.us/ArchiveCenter/ViewFile/Item/18108\">A preview of City of Richmond's Resolution No. 128-26 adopted in July 2026. </a></p>"
+      }
+    },
+    {
+      "unique_id": "utah-investor-study-assesses-west-gateway-projec",
+      "media_position": "right",
+      "group": "Developer",
+      "start_date": {
+        "day": 29,
+        "year": 2026,
+        "month": 7
+      },
+      "end_date": {
+        "day": 29,
+        "year": 2026,
+        "month": 7
+      },
+      "text": {
+        "text": "<p>A 200-page feasibility study was commissioned by the Rural Utah Infrastructure Coalition–a group promoting public investment in terminals for Utah's coal exports. The study examines the potential to export coal to OBOT in West Oakland, following the expected closure of the Levin-Richmond Terminal at the end of 2026. </p><p>The study estimates that the development of the coal terminal may cost up to $625 million, significantly more than the initial estimated cost by developers at $250 million and by the Department of Energy at $213 million.</p>",
+        "headline": "Utah investor study assesses West Gateway Project for coal exports"
+      },
+      "media": {
+        "alt": "A preview of RUIC-sponsored Norda Stelo feasibility study.",
+        "url": "<a data-flickr-embed=\"true\" href=\"https://ruic.utah.gov/wp-content/uploads/2026/09/Port-Study-RUIC-Bulk-Commodity-Ocean-Terminals-Study.pdf\"><img src=\"https://live.staticflickr.com/65535/55679622409_2abc4d8414_b.jpg\" width=\"819\" height=\"1024\" alt=\"RUIC\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+        "caption": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://ruic.utah.gov/wp-content/uploads/2026/09/Port-Study-RUIC-Bulk-Commodity-Ocean-Terminals-Study.pdf\">A preview of RUIC-sponsored Norda Stelo feasibility study.</a></p>"
+      }
+    },
+    {
+      "unique_id": "supervisor-nikki-fortunato-bas-sends-gov-newsom",
+      "group": "Local Govt.",
+      "start_date": {
+        "day": 9,
+        "year": 2026,
+        "month": 9
+      },
+      "end_date": {
+        "day": 9,
+        "year": 2026,
+        "month": 9
+      },
+      "text": {
+        "text": "<p>Nikki Forunato Bas is a member of the Alameda County Board of Supervisors representing District 5, consisting of parts of Oakland, Albany, Berkeley, Emeryville, and Piedmont. Bas sent a letter to Gov. Newsom, urging him to sign AB40.</p><hr><blockquote><p>\"The communities I represent already face disproportionate health harms from particulate pollution,\" Bas wrote. \"Coal transport would worsen these inequities.\"</p></blockquote><p></p>",
+        "headline": "Supervisor Nikki Fortunato Bas sends Gov. Newsom letter of support for AB40"
+      },
+      "media": {
+        "url": "<a data-flickr-embed=\"true\" href=\"https://drive.google.com/file/d/1Q-xwIPXb3zRyfZXN1KenRkxFshAmt-JR/view\"><img src=\"https://live.staticflickr.com/65535/55679662644_2e1d23f4bb_b.jpg\" width=\"819\" height=\"1024\" alt=\"Nikki-Bas\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+        "caption": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://drive.google.com/file/d/1Q-xwIPXb3zRyfZXN1KenRkxFshAmt-JR/view\">A preview of Nikki Fortunato Bas' letter to Gov. Newsom. </a></p>"
+      }
+    },
+    {
+      "unique_id": "berkeley-adopts-resolution-opposing-coal-facilit",
+      "group": "Local Govt.",
+      "start_date": {
+        "day": 15,
+        "year": 2026,
+        "month": 9
+      },
+      "end_date": {
+        "day": 15,
+        "year": 2026,
+        "month": 9
+      },
+      "text": {
+        "text": "The City Council of Berkeley passes and adopts Resolution No. 72,434–N.S., opposing the handling, storage, and transport of coal and petcoke in the San Francisco Bay Area. The resolution also urges the Bay Area Air District to conduct a stringent, comprehensive environmental review of the proposed OBOT facility, in support of AB 40.",
+        "headline": "Berkeley adopts resolution opposing coal facilities and urging review of terminal"
+      },
+      "media": {
+        "alt": "A preview of the City of Berkeley's Resolution No. 72,434–N.S. adopted in September 2026.",
+        "url": "<a data-flickr-embed=\"true\" href=\"https://records.cityofberkeley.info/PublicAccess/api/Document/AdgK8LHO3YFEais0dC8h2erCbHKXJWsWog%C3%89Vvk9pfxbYILg65XZvgSvThiF6cukaqmMsi%C3%89ZoMyD0I6OgHArRC8I%3D/\"><img src=\"https://live.staticflickr.com/65535/55678450602_b11dc39ff8_b.jpg\" width=\"819\" height=\"1024\" alt=\"Berkeley\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+        "caption": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://records.cityofberkeley.info/PublicAccess/api/Document/AdgK8LHO3YFEais0dC8h2erCbHKXJWsWog%C3%89Vvk9pfxbYILg65XZvgSvThiF6cukaqmMsi%C3%89ZoMyD0I6OgHArRC8I%3D/\">A preview of the City of Berkeley's Resolution No. 72,434–N.S. adopted in September 2026. </a></p>"
+      }
+    },
+    {
+      "unique_id": "gov-newsom-signs-bill-increasing-regulatory-scru",
+      "group": "State Govt.",
+      "start_date": {
+        "day": 28,
+        "year": 2026,
+        "month": 9
+      },
+      "end_date": {
+        "day": 28,
+        "year": 2026,
+        "month": 9
+      },
+      "text": {
+        "text": "Gov. Newsom signs AB40 into law. The law will require the West Gateway Project to undergo an environmental impact review. The law gives regulators another opportunity to examine the environmental and health risks of storing and shipping up to 10 million tons of coal annually through West Oakland.\n\n<hr><p><blockquote>“California doesn’t need Trump’s dirty coal,\" Bonta said in a news release.</blockquote></p>",
+        "headline": "Gov. Newsom signs bill increasing regulatory scrutiny of large coal facilities"
+      },
+      "media": {
+        "alt": "A preview of the Community First Coal Review Act, also known as AB40, put forward by Assemblymember Mia Bonta, and backed by environmental justice organizations.",
+        "url": "<a data-flickr-embed=\"true\" href=\"https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGN-msg-AB-40.pdf\"><img src=\"https://live.staticflickr.com/65535/55679866975_8276f4d40c_b.jpg\" width=\"819\" height=\"1024\" alt=\"Newsom\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+        "caption": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.gov.ca.gov/wp-content/uploads/2026/09/SIGN-msg-AB-40.pdf\">A preview of the Community First Coal Review Act, also known as AB40, put forward by Assemblymember Mia Bonta, and backed by environmental justice organizations. </a></p>"
+      }
+    },
+    {
+      "unique_id": "courts-dismiss-coal-developer-s-1-billion-lawsui",
+      "media_position": "right",
+      "group": "Developer",
+      "start_date": {
+        "day": 30,
+        "year": 2026,
+        "month": 9
+      },
+      "end_date": {
+        "day": 30,
+        "year": 2026,
+        "month": 9
+      },
+      "text": {
+        "text": "<p>In 2024, developer Insight Terminal Solutions filed suit in federal court in Kentucky against the City of Oakland. ITS claimed that Oakland drove the company into bankruptcy by preventing the developer from developing part of the old Oakland Army Base. However, federal judge Benjamin Beaton dismissed these claims, while raising questions about the lawsuit.</p><hr><blockquote><p>\"Why are these tort claims between a California-based plaintiff and a California municipality, involving alleged misconduct in California that violated California state law, being litigated in Louisville, Kentucky?,\" Beaton wrote.</p></blockquote><p></p>",
+        "headline": "Courts dismiss coal developer's $1 billion lawsuit against Oakland"
+      },
+      "media": {
+        "alt": "A preview of the Opinion & Order of Dismissal from the United States District Court, Western District of Kentucky, Louisville, on Insight Terminal Solutions, LLC v. City of Oakland.",
+        "url": "<a data-flickr-embed=\"true\" href=\"https://docs.justia.com/cases/federal/district-courts/kentucky/kywdce/3:2025cv00023/137591/87\"><img src=\"https://live.staticflickr.com/65535/55679622429_d01ec66978_b.jpg\" width=\"819\" height=\"1024\" alt=\"ITS vs Oakland\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+        "caption": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://docs.justia.com/cases/federal/district-courts/kentucky/kywdce/3:2025cv00023/137591/87\">A preview of the Opinion &amp; Order of Dismissal from the United States District Court, Western District of Kentucky, Louisville, on Insight Terminal Solutions, LLC v. City of Oakland. </a></p>"
+      }
+    },
+    {
+      "unique_id": "albany-adopts-resolution-opposing-coal-facilitie",
+      "group": "Local Govt.",
+      "start_date": {
+        "day": 19,
+        "year": 2026,
+        "month": 10
+      },
+      "end_date": {
+        "day": 19,
+        "year": 2026,
+        "month": 10
+      },
+      "text": {
+        "text": "The City Council of Albany passes and adopts Resolution No. 2026-77, opposing facilities that handle and store coal and petcoke in the San Francisco Bay Area. The resolution also urges the Bay Area Air District to conduct a stringent, comprehensive environmental review of the proposed OBOT facility.",
+        "headline": "Albany adopts resolution opposing coal facilities and urging review of terminal"
+      },
+      "media": {
+        "alt": "A preview of the City of Albany's Resolution No. 2026-77 adopted in May 2026.",
+        "url": "<a data-flickr-embed=\"true\" href=\"https://www.albanyca.gov/files/assets/city/v/1/02-government/documents/resolutions/2026/reso-2026-77-opposing-coal-and-petcoke-facilities.pdf\"><img src=\"https://live.staticflickr.com/65535/55679866930_ae99dd0de2_b.jpg\" width=\"819\" height=\"1024\" alt=\"Albany\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+        "caption": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.albanyca.gov/files/assets/city/v/1/02-government/documents/resolutions/2026/reso-2026-77-opposing-coal-and-petcoke-facilities.pdf\">A preview of the City of Albany's Resolution No. 2026-77 adopted in May 2026. </a></p>"
+      }
+    },
+    {
+      "unique_id": "developers-file-for-permits-with-the-bay-area-ai",
+      "group": "Developer",
+      "start_date": {
+        "day": 30,
+        "year": 2026,
+        "month": 10
+      },
+      "end_date": {
+        "day": 30,
+        "year": 2026,
+        "month": 10
+      },
+      "text": {
+        "text": "West Gateway Project developers submit permit applications to the Bay Area Air District.",
+        "headline": "Developers file for permits with the Bay Area Air District"
+      }
+    },
+    {
+      "unique_id": "alameda-sends-letter-to-bay-area-air-district-ur",
+      "group": "Local Govt.",
+      "start_date": {
+        "day": 24,
+        "year": 2026,
+        "month": 11
+      },
+      "end_date": {
+        "day": 24,
+        "year": 2026,
+        "month": 11
+      },
+      "text": {
+        "text": "The City of Alameda urges the Bay Area Air District to evaluate the environmental and health impacts of the proposed OBOT terminal, citing AB 40 and the California Environmental Quality Act. \n\n<hr><blockquote><p>\"Concerns about cumulative impacts also extend to residents of the City of Alameda. Alameda Point and other neighborhoods in West Alameda are immediately adjacent to the Port of Oakland and are exposed to pollution from regional freight activity and the I-880/I-80 freeway corridor.\" </p></blockquote>",
+        "headline": "Alameda sends letter to Bay Area Air District, urging review of coal terminal"
+      },
+      "media": {
+        "alt": "A preview of the City of Alameda's letter to the Bay Area Air District, sent on Nov. 24, 2026.",
+        "url": "<a data-flickr-embed=\"true\" href=\"https://nocoalinoakland.info/wp-content/uploads/2026/11/CityOfAlameda_LetterToBAAD_2026-11-24.pdf\"><img src=\"https://live.staticflickr.com/65535/55679563223_132aecc355_b.jpg\" width=\"819\" height=\"900\" alt=\"Alameda\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+        "caption": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://nocoalinoakland.info/wp-content/uploads/2026/11/CityOfAlameda_LetterToBAAD_2026-11-24.pdf\">A preview of the City of Alameda's letter to the Bay Area Air District, sent on Nov. 24, 2026. </a></p>"
+      }
+    },
+    {
+      "unique_id": "developers-anticipated-start-date-of-terminal-co",
+      "group": "Developer",
+      "start_date": {
+        "day": 1,
+        "year": 2027,
+        "month": 3
+      },
+      "end_date": {
+        "day": 30,
+        "year": 2027,
+        "month": 9
+      },
+      "text": {
+        "text": "<p>According to its permit application, developers plan to begin construction of the facility in 2027, pending approvals. The facility will require 76 permits from 20 different agencies and will need to undergo an environmental impact review under AB40. However, the application does not mention whether its expected timeline accounts for an extensive EIR process.</p><hr><blockquote><p>\"As the District is aware, the construction is scheduled to begin in Q2/Q3 2027.\"</p></blockquote><p></p>",
+        "headline": "Developers' anticipated start date of terminal construction"
+      }
+    },
+    {
+      "unique_id": "what-is-the-estimated-start-date-for-coal-export",
+      "media_position": "right",
+      "group": "Developer",
+      "start_date": {
+        "day": 1,
+        "year": 2028,
+        "month": 10
+      },
+      "end_date": {
+        "day": 30,
+        "year": 2028,
+        "month": 10
+      },
+      "text": {
+        "text": "<p>While the developers and the Department of Energy have announced the end of 2028 as the expected date for OBOT's first cargo shipments, RUIC's investor study suggests it can take far longer.</p><hr><blockquote><p>\"The overall project duration is estimated at approximately <strong>53 months</strong> from the start of engineering to first cargo,\" the study writes. \"The OBOT proponent's October 2028 first-cargo target is not consistent with this schedule.\"</p></blockquote><p></p>",
+        "headline": "What is the estimated start date for coal exports?"
+      },
+      "media": {
+        "alt": "A preview of the Rural Utah Infrastructure Coalition-sponsored study for coal exports.",
+        "url": "<a data-flickr-embed=\"true\" href=\" https://ruic.utah.gov/wp-content/uploads/2026/09/Port-Study-RUIC-Bulk-Commodity-Ocean-Terminals-Study.pdf\"><img src=\"https://live.staticflickr.com/65535/55679563218_5a58f5c153_b.jpg\" width=\"600\" height=\"400\" alt=\"Final slide\"/></a><script async src=\"//embedr.flickr.com/assets/client-code.js\" charset=\"utf-8\"></script>",
+        "caption": "<p><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://ruic.utah.gov/wp-content/uploads/2026/09/Port-Study-RUIC-Bulk-Commodity-Ocean-Terminals-Study.pdf\">A preview of the Rural Utah Infrastructure Coalition-sponsored study for coal exports. </a></p>"
+      }
+    }
+  ],
+  "settings": {
+    "theme": "light",
+    "ogImage": {
+      "blobRef": {
+        "$type": "blob",
+        "ref": {
+          "$link": "bafkreidtzyymjju6b6eh7fd4anp3bbe3ojhcd7f5uw4eg327amd2bq42em"
+        },
+        "mimeType": "image/png",
+        "size": 66335
+      },
+      "url": "https://bsky.social/xrpc/com.atproto.sync.getBlob?did=did:plc:btidastezbktttrg2thdcrbq&cid=bafkreidtzyymjju6b6eh7fd4anp3bbe3ojhcd7f5uw4eg327amd2bq42em"
+    },
+    "language": "en",
+    "fontPairing": "fjalla-average",
+    "highContrast": true,
+    "initialIndex": 0,
+    "reverseOrder": false
+  }
+}
