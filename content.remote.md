@@ -1,24 +1,5 @@
 &nbsp;
 
-```html
-embed: scrollvideo
-source: coalstepper_optimized.mp4
-poster: 
-length: 5
----
-at: 15
-
-Moves first
----
-at: 50
-
-halfway through
----
-at: 85
-
-almost there.
-```
-
 &nbsp;
 
 ```html
