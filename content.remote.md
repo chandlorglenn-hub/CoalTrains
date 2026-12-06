@@ -56,7 +56,7 @@ at: 65
 position: right
 
 <p><bold>Oakland</bold></p>
-<p><i>“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes, and people who are living in West Oakland just have to kind of live with it.”</i></p> 
+<p><i>“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes.”</i></p> 
 
 <p>Oakland resident Elijah Dove</p> 
 ---
