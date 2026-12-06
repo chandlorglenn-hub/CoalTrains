@@ -35,7 +35,7 @@ dot: true
 caption: Follow the line as you scroll
 ---
 embed: scrollvideo
-source: coal-train-map1.png
+source: coal-train.svg
 poster:
 length: 5
 
