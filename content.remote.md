@@ -162,41 +162,41 @@ aspect: 3x2
 
 ---
 embed: image
-image: banner drop-1 (3).jpg
+image: bannerdrop-1.jpg
 alt: image1
 caption: image1
 
 ---
 embed: image
-image: banner drop-5.jpg
+image: bannerdrop-1.jpg
 alt: image1
 caption: image1
 ---
 embed: image
-source: banner drop-5.jpg
-alt: image1
-caption: image1
-
----
-embed: image
-source: banner drop-5.jpg
+source: bannerdrop-1.jpg
 alt: image1
 caption: image1
 
 ---
 embed: image
-source: banner drop-5.jpg
+source: bannerdrop-1.jpg
 alt: image1
 caption: image1
 
 ---
 embed: image
-source: banner drop-5.jpg
+source: bannerdrop-1.jpg
+alt: image1
+caption: image1
+
+---
+embed: image
+source: bannerdrop-1.jpg
 alt: image1
 caption: image1
 ```
 
-**Autobiographies Here&nbsp;**
+Autobiographies Here&nbsp;
 
 Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at…
 
