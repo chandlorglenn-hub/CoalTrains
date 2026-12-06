@@ -33,9 +33,34 @@ source: coal-train.svg
 alt: Route of train line
 dot: true
 caption: Follow the line as you scroll
+---
+embed: scrolly
+position: right
+
+---
+at: 15
+
+“We have a lot of invisible population, and people who are just trying to get by day to day. It's very easy for people to turn a blind eye to the issues that people have just learned to deal with and suffer through.”
+Director of Research, Evaluation, and Community Health at Baywell Health Community, Reginauld Jackson
+---
+at: 45
+
+Berkeley “If we're supposedly making the world a better place and a cleaner place, then why go backwards?”
+Berkeley resident Becca Todd
+---
+at: 65
+
+Oakland
+“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes, and people who are living in West Oakland just have to kind of live with it.”
+Oakland resident Elijah Dove 
+---
+at: 85
+
+Berkeley “If we're supposedly making the world a better place and a cleaner place, then why go backwards?”
+Berkeley resident Becca Todd
 ```
 
-**Block Quotes**
+Block Quotes
 
 Richmond
 
@@ -87,12 +112,15 @@ embed: grid
 columns: 3
 aspect: 3x2
 ---
+embed: video
 source: <iframe width="560" height="315" src="https://www.youtube.com/embed/eelfrHtmk68?si=o7KTo6u6cTcwp9kY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 caption: Vox Pop: Health 
 ---
+embed: video 
 source: <iframe width="560" height="315" src="https://www.youtube.com/embed/iwd8N6K-sLk?si=SPTt5bO6tOXDBnh7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 caption: Vox Pop: Community 
 ---
+embed: video
 source: <iframe width="560" height="315" src="https://www.youtube.com/embed/_ysomCGaZLw?si=OPrZcND661P8V3sr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 caption: Vox Pop: Environment
 ```
