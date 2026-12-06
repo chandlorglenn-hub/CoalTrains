@@ -34,8 +34,10 @@ alt: Route of train line
 dot: true
 caption: Follow the line as you scroll
 ---
-embed: scrolly
+embed: scrollvideo
 source: coal-train-map1.png
+poster:
+length: 5
 
 ---
 at: 10
@@ -107,7 +109,7 @@ source: <iframe width="560" height="315" src="https://www.youtube.com/embed/_yso
 caption: Vox Pop: Environment
 ```
 
-Health
+**Health**
 
 A 2024 UC Davis study estimated that up to 10 coal trains per week could travel through the East Bay. These trains would release fine particulate matter, known as PM2.5, potentially exposing nearby communities to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
 
@@ -121,7 +123,7 @@ style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding:
 “We have a lot of invisible population, and people who are just trying to get by day to day. It's very easy for people to turn a blind eye to the issues that people have just learned to deal with and suffer through.”
 ```
 
-Environment & Climate
+**Environment & Climate**
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation. If built, the West Gateway Project would become a linchpin for coal transit from Utah mines for use across the Pacific in Asia.&nbsp;
 
@@ -214,8 +216,6 @@ Chandlor Henderson is a first-year journalism student… Social Media handle
 &nbsp;
 
 Qianshan Weng is a first-year journalism student… Social Media handle
-
-&nbsp;
 
 ```html
 
