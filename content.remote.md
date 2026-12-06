@@ -40,24 +40,25 @@ position: right
 ---
 at: 15
 
-“We have a lot of invisible population, and people who are just trying to get by day to day. It's very easy for people to turn a blind eye to the issues that people have just learned to deal with and suffer through.”
-Director of Research, Evaluation, and Community Health at Baywell Health Community, Reginauld Jackson
+<p><bold>Berkeley</bold></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
+
+<p>Berkeley resident Becca Todd</p>
 ---
 at: 45
 
-Berkeley “If we're supposedly making the world a better place and a cleaner place, then why go backwards?”
-Berkeley resident Becca Todd
+<p><bold>Berkeley</bold></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
+
+<p>Berkeley resident Becca Todd</p>
 ---
 at: 65
 
-Oakland
-“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes, and people who are living in West Oakland just have to kind of live with it.”
-Oakland resident Elijah Dove 
+<p><bold>Oakland</bold></p>
+<p><i>“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes, and people who are living in West Oakland just have to kind of live with it.”</i></p> 
+
+<p>Oakland resident Elijah Dove</p> 
 ---
 at: 85
 
-Berkeley “If we're supposedly making the world a better place and a cleaner place, then why go backwards?”
-Berkeley resident Becca Todd
 ```
 
 Block Quotes
@@ -66,8 +67,6 @@ Richmond
 
 **“We have a lot of invisible population, and people who are just trying to get by day to day. It's very easy for people to turn a blind eye to the issues that people have just learned to deal with and suffer through.”**  
 Director of Research, Evaluation, and Community Health at Baywell Health Community, Reginauld Jackson&nbsp;
-
-&nbsp;
 
 Berkeley&nbsp;  
 **“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”**
@@ -133,13 +132,13 @@ The study also identified racial disparities in projected pollution exposure. Hi
 
 ```html
 embed: pullquote
-cite: Jane Doe
+cite: Director of Research, Evaluation, and Community Health at Baywell Health Community, Reginauld Jackson 
 style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
 
-We never expected the train to leave on its own.
+“We have a lot of invisible population, and people who are just trying to get by day to day. It's very easy for people to turn a blind eye to the issues that people have just learned to deal with and suffer through.”
 ```
 
-**Environment & Climate**
+Environment & Climate
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation. If built, the West Gateway Project would become a linchpin for coal transit from Utah mines for use across the Pacific in Asia.&nbsp;
 
