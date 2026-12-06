@@ -1,5 +1,3 @@
-&nbsp;
-
 Introduction: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
 
 ```html
@@ -88,10 +86,78 @@ We never expected the train to leave on its own.
 
 **Environment & Climate**
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. This is Mary’s copy of the code.&nbsp;
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.&nbsp;
 
 ```js
-<div style="min-height:515px" id="datawrapper-vis-zG99V"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/zG99V/embed.js" charset="utf-8" data-target="#datawrapper-vis-zG99V"></script><noscript><img src="https://datawrapper.dwcdn.net/zG99V/full.png" alt="What Does California Use for its Electricity? (Area Chart)" /></noscript></div>
+<div style="min-height:419px" id="datawrapper-vis-7jOA1"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/7jOA1/embed.js" charset="utf-8" data-target="#datawrapper-vis-7jOA1"></script><noscript><img src="https://datawrapper.dwcdn.net/7jOA1/full.png" alt="Locator map" /></noscript></div>
+```
+
+Ut enim ad minim veniam, quis nostrud exercitation.
+
+```js
+size: text
+---
+<div style="min-height:673px" id="datawrapper-vis-zG99V"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/zG99V/embed.js" charset="utf-8" data-target="#datawrapper-vis-zG99V"></script><noscript><img src="https://datawrapper.dwcdn.net/zG99V/full.png" alt="What does California use for its electricity? (Area Chart)" /></noscript></div>
+```
+
+&nbsp;
+
+```js
+size: text
+---
+<div style="min-height:586px" id="datawrapper-vis-StAYE"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/StAYE/embed.js" charset="utf-8" data-target="#datawrapper-vis-StAYE"></script><noscript><img src="https://datawrapper.dwcdn.net/StAYE/full.png" alt="Graph showing total net greenhouse gas emissions by fuel, sector and gas from 2015 to 2024. Coal is at 28%." /></noscript></div>
+```
+
+&nbsp;
+
+```js
+size: text
+---
+<div style="min-height:785px" id="datawrapper-vis-a1fZA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1fZA/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1fZA"></script><noscript><img src="https://datawrapper.dwcdn.net/a1fZA/full.png" alt="Departure from Average Temperatures in Celsius" /></noscript></div>
+```
+
+**Photo Gallery&nbsp;**
+
+```html
+embed: grid
+columns: 3
+rows: 2
+aspect: 3x2
+
+---
+embed: image
+image: banner drop-1 (3).jpg
+alt: image1
+caption: image1
+
+---
+embed: image
+image: banner drop-5.jpg
+alt: image1
+caption: image1
+---
+embed: image
+source: 3
+alt: image1
+caption: image1
+
+---
+embed: image
+source: 4
+alt: image1
+caption: image1
+
+---
+embed: image
+source: 5
+alt: image1
+caption: image1
+
+---
+embed: image
+source: 6
+alt: image1
+caption: image1
 ```
 
 &nbsp;
