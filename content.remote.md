@@ -35,7 +35,7 @@ dot: true
 caption: Follow the line as you scroll
 ---
 embed: scrolly
-position: right
+source: coal-train-map1.png
 
 ---
 at: 10
@@ -66,7 +66,7 @@ position: right
 <p>Berkeley resident Becca Todd</p>
 ```
 
-**Title of Film Mini Doc**
+Title of Film Mini Doc
 
 ```
 size: text
