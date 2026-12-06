@@ -162,13 +162,13 @@ aspect: 3x2
 
 ---
 embed: image
-image: bannerdrop-1.jpg
+source: bannerdrop-1.jpg
 alt: image1
 caption: image1
 
 ---
 embed: image
-image: bannerdrop-1.jpg
+source: bannerdrop-1.jpg
 alt: image1
 caption: image1
 ---
