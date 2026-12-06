@@ -38,32 +38,32 @@ embed: scrolly
 position: right
 
 ---
-at: 15
+at: 10
 position: right
 
-<p><bold>Berkeley</bold></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
+<p><b>Berkeley</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
 
 <p>Berkeley resident Becca Todd</p>
 ---
-at: 45
+at: 35
 position: right
 
-<p><bold>Berkeley</bold></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
-
+<p><b>Berkeley</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
 <p>Berkeley resident Becca Todd</p>
 ---
 at: 65
 position: right
 
-<p><bold>Oakland</bold></p>
+<p><b>Oakland</b></p>
 <p><i>“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes.”</i></p> 
 
 <p>Oakland resident Elijah Dove</p> 
 ---
-at: 85
+at: 80
 position: right
 
-
+<p><b>Berkeley</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
+<p>Berkeley resident Becca Todd</p>
 ```
 
 **Title of Film Mini Doc**
@@ -87,7 +87,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 **Mini Videos&nbsp;**
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.&nbsp;
+Advocates and residents along the East Bay have organized to deter the development of the coal terminal.
 
 ```html
 embed: grid
@@ -107,7 +107,7 @@ source: <iframe width="560" height="315" src="https://www.youtube.com/embed/_yso
 caption: Vox Pop: Environment
 ```
 
-**Health**
+Health
 
 A 2024 UC Davis study estimated that up to 10 coal trains per week could travel through the East Bay. These trains would release fine particulate matter, known as PM2.5, potentially exposing nearby communities to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
 
@@ -196,6 +196,26 @@ caption: image1
 ```
 
 **Autobiographies Here&nbsp;**
+
+Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at…
+
+&nbsp;
+
+Mary Mijares is a first-year journalism student… Social Media handle
+
+&nbsp;
+
+Nichelle Wong is a first-year journalism student… Social Media handle
+
+&nbsp;
+
+Chandlor Henderson is a first-year journalism student… Social Media handle
+
+&nbsp;
+
+Qianshan Weng is a first-year journalism student… Social Media handle
+
+&nbsp;
 
 ```html
 
