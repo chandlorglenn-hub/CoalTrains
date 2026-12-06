@@ -161,10 +161,12 @@ rows: 2
 aspect: 3x2
 
 ---
-embed: image
-source: bannerdrop-1.jpg
+embed: modal
+id: breakaway
+image: bannerdrop-1.jpg
 alt: image1
 caption: image1
+poster: bannerdrop-1.jpg
 
 ---
 embed: image
