@@ -32,7 +32,6 @@ embed: drawpath
 source: coal-train.svg
 alt: Route of train line
 dot: true
-caption: Follow the line as you scroll
 ---
 embed: scrollvideo
 source: coal-train.svg
@@ -68,7 +67,7 @@ position: right
 <p>Berkeley resident Becca Todd</p>
 ```
 
-Title of Film Mini Doc
+**Title of Film Mini Doc**
 
 ```
 size: text
@@ -89,7 +88,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 **Mini Videos&nbsp;**
 
-Advocates and residents along the East Bay have organized to deter the development of the coal terminal.
+Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.
 
 ```html
 embed: grid
@@ -174,25 +173,25 @@ alt: image1
 caption: image1
 ---
 embed: image
-source: 3
+source: banner drop-5.jpg
 alt: image1
 caption: image1
 
 ---
 embed: image
-source: 4
+source: banner drop-5.jpg
 alt: image1
 caption: image1
 
 ---
 embed: image
-source: 5
+source: banner drop-5.jpg
 alt: image1
 caption: image1
 
 ---
 embed: image
-source: 6
+source: banner drop-5.jpg
 alt: image1
 caption: image1
 ```
