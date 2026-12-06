@@ -1,6 +1,12 @@
 **CHANDLOR COPY OF CODE**
 
-Introduction: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.
+Introduction:For decades, East Bay communities have faced industrial pollution from congested freeways, railways and maritime activity. Exposure to air pollution has been linked to asthma, respiratory illnesses and cancer.
+
+Now, a proposed coal export terminal in West Oakland could introduce another source of pollution to the region. The project, involving Oakland Bulk and Oversized Terminal, Insight Terminal Solutions and local developer Phil Tagami, seeks to export up to 20 billion pounds of coal annually.
+
+If built, the West Gateway Project would transport coal through already environmentally burdened East Bay communities, from Rodeo to Oakland, raising concerns about the region’s air quality and public health.
+
+&nbsp;
 
 ```html
 embed: scrollvideo
@@ -90,13 +96,9 @@ We never expected the train to leave on its own.
 
 **Environment & Climate**
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation.&nbsp;
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation.
 
-```js
-<div style="min-height:419px" id="datawrapper-vis-7jOA1"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/7jOA1/embed.js" charset="utf-8" data-target="#datawrapper-vis-7jOA1"></script><noscript><img src="https://datawrapper.dwcdn.net/7jOA1/full.png" alt="Locator map" /></noscript></div>
-```
-
-Ut enim ad minim veniam, quis nostrud exercitation.
+If built, the West Gateway Project would become a linchpin for coal transit from Utah mines for use across the Pacific in Asia.&nbsp;
 
 ```js
 size: text
@@ -104,15 +106,7 @@ size: text
 <div style="min-height:673px" id="datawrapper-vis-zG99V"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/zG99V/embed.js" charset="utf-8" data-target="#datawrapper-vis-zG99V"></script><noscript><img src="https://datawrapper.dwcdn.net/zG99V/full.png" alt="What does California use for its electricity? (Area Chart)" /></noscript></div>
 ```
 
-&nbsp;
-
-```js
-size: text
----
-<div style="min-height:586px" id="datawrapper-vis-StAYE"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/StAYE/embed.js" charset="utf-8" data-target="#datawrapper-vis-StAYE"></script><noscript><img src="https://datawrapper.dwcdn.net/StAYE/full.png" alt="Graph showing total net greenhouse gas emissions by fuel, sector and gas from 2015 to 2024. Coal is at 28%." /></noscript></div>
-```
-
-&nbsp;
+Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation.
 
 ```js
 size: text
