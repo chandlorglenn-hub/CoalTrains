@@ -6,8 +6,6 @@ Now, a proposed coal export terminal in West Oakland could introduce another sou
 
 If built, the West Gateway Project would transport coal through already environmentally burdened East Bay communities, from Rodeo to Oakland, raising concerns about the region’s air quality and public health.
 
-&nbsp;
-
 ```html
 embed: scrollvideo
 source: coalstepper_optimized.mp4 
@@ -113,6 +111,18 @@ size: text
 ---
 <div style="min-height:785px" id="datawrapper-vis-a1fZA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1fZA/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1fZA"></script><noscript><img src="https://datawrapper.dwcdn.net/a1fZA/full.png" alt="Departure from Average Temperatures in Celsius" /></noscript></div>
 ```
+
+&nbsp;
+
+```html
+embed: pullquote
+cite: Jane Doe
+style: border-top: 2px solid #0b5fa5; border-bottom: 2px solid #0b5fa5; padding: 1.5rem 0
+
+Something about climate, etc. etc. 
+```
+
+&nbsp;
 
 **Photo Gallery&nbsp;**
 
