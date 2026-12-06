@@ -39,18 +39,21 @@ position: right
 
 ---
 at: 15
+position: right
 
 <p><bold>Berkeley</bold></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
 
 <p>Berkeley resident Becca Todd</p>
 ---
 at: 45
+position: right
 
 <p><bold>Berkeley</bold></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
 
 <p>Berkeley resident Becca Todd</p>
 ---
 at: 65
+position: right
 
 <p><bold>Oakland</bold></p>
 <p><i>“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes, and people who are living in West Oakland just have to kind of live with it.”</i></p> 
@@ -58,32 +61,12 @@ at: 65
 <p>Oakland resident Elijah Dove</p> 
 ---
 at: 85
+position: right
+
 
 ```
 
-Block Quotes
-
-Richmond
-
-**“We have a lot of invisible population, and people who are just trying to get by day to day. It's very easy for people to turn a blind eye to the issues that people have just learned to deal with and suffer through.”**  
-Director of Research, Evaluation, and Community Health at Baywell Health Community, Reginauld Jackson&nbsp;
-
-Berkeley&nbsp;  
-**“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”**
-
-Berkeley resident Becca Todd
-
-&nbsp;
-
-Oakland
-
-**“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes, and people who are living in West Oakland just have to kind of live with it.”**
-
-Oakland resident Elijah Dove&nbsp;
-
-&nbsp;
-
-Title of Film Mini Doc
+**Title of Film Mini Doc**
 
 ```
 size: text
