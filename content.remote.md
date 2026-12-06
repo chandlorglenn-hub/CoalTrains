@@ -1,6 +1,6 @@
 **CHANDLOR COPY OF CODE**
 
-Introduction:For decades, East Bay communities have faced industrial pollution from congested freeways, railways and maritime activity. Exposure to air pollution has been linked to asthma, respiratory illnesses and cancer.
+For decades, East Bay communities have faced industrial pollution from congested freeways, railways and maritime activity. Exposure to air pollution has been linked to asthma, respiratory illnesses and cancer.
 
 Now, a proposed coal export terminal in West Oakland could introduce another source of pollution to the region. The project, involving Oakland Bulk and Oversized Terminal, Insight Terminal Solutions and local developer Phil Tagami, seeks to export up to 20 billion pounds of coal annually.
 
