@@ -94,9 +94,7 @@ We never expected the train to leave on its own.
 
 **Environment & Climate**
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation.
-
-If built, the West Gateway Project would become a linchpin for coal transit from Utah mines for use across the Pacific in Asia.&nbsp;
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation. If built, the West Gateway Project would become a linchpin for coal transit from Utah mines for use across the Pacific in Asia.&nbsp;
 
 ```js
 size: text
