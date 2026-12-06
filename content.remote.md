@@ -14,28 +14,18 @@ length: 5
 ---
 at: 15
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet.
+For over a decade, Oakland residents have opposed the proposed coal terminal in West Oakland because of its potential environmental and health risks. But in July 2026, President Donald Trump committed $75 million to the West Oakland Terminal (OBOT).
 ---
 at: 50
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet.
+Residents express concern over exposure to dust from open-air coal trains and their presence in Black and brown communities. Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal.
 ---
 at: 85
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet.
+Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway Project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.
 ```
 
-**First Box:**
-
-For over a decade, Oakland residents have opposed the proposed coal terminal in West Oakland because of its potential environmental and health risks. But in July 2026, President Donald Trump committed \$75 million to the West Oakland Terminal (OBOT).
-
-**Second Box:**
-
-Residents express concern over exposure to dust from open-air coal trains and their presence in Black and brown communities. Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal.
-
-**Third Box:**
-
-Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway Project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.
+Text Here if needed&nbsp;
 
 ```html
 embed: drawpath
