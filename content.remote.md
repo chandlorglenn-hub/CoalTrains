@@ -163,6 +163,7 @@ aspect: 3x2
 ---
 embed: modal
 id: breakaway
+label: watch this vid
 image: bannerdrop-1.jpg
 alt: image1
 caption: image1
