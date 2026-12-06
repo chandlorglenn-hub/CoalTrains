@@ -25,7 +25,17 @@ at: 85
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Lorem ipsum dolor sit amet.
 ```
 
-Some more text and lines here.&nbsp;
+**First Box:**
+
+For over a decade, Oakland residents have opposed the proposed coal terminal in West Oakland because of its potential environmental and health risks. But in July 2026, President Donald Trump committed \$75 million to the West Oakland Terminal (OBOT).
+
+**Second Box:**
+
+Residents express concern over exposure to dust from open-air coal trains and their presence in Black and brown communities. Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal.
+
+**Third Box:**
+
+Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway Project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.
 
 ```html
 embed: drawpath
@@ -35,7 +45,31 @@ dot: true
 caption: Follow the line as you scroll
 ```
 
-**Title of Film Mini Doc**
+**Block Quotes**
+
+Richmond
+
+**“We have a lot of invisible population, and people who are just trying to get by day to day. It's very easy for people to turn a blind eye to the issues that people have just learned to deal with and suffer through.”**  
+Director of Research, Evaluation, and Community Health at Baywell Health Community, Reginauld Jackson&nbsp;
+
+&nbsp;
+
+Berkeley&nbsp;  
+**“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”**
+
+Berkeley resident Becca Todd
+
+&nbsp;
+
+Oakland
+
+**“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes, and people who are living in West Oakland just have to kind of live with it.”**
+
+Oakland resident Elijah Dove&nbsp;
+
+&nbsp;
+
+Title of Film Mini Doc
 
 ```
 size: text
@@ -115,14 +149,14 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 ```html
 embed: pullquote
 cite: Jane Doe
-style: border-top: 2px solid #0b5fa5; border-bottom: 2px solid #0b5fa5; padding: 1.5rem 0
+style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
 
 Something about climate, etc. etc. 
 ```
 
-&nbsp;
-
 **Photo Gallery&nbsp;**
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
 ```html
 embed: grid
@@ -165,5 +199,13 @@ source: 6
 alt: image1
 caption: image1
 ```
+
+**Autobiographies Here&nbsp;**
+
+```html
+
+```
+
+&nbsp;
 
 &nbsp;
