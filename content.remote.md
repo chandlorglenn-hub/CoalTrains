@@ -54,14 +54,14 @@ position: left
 <p><b>Richmond</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
 <p>Dr. Bart Ostro</p>
 ---
-at: 65
+at: 60
 position: right
 
 <p><b>Berkeley</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
 <p>Berkeley resident Becca Todd</p>
 
 ---
-at: 80
+at: 85
 position: left
 
 <p><b>Oakland</b></p>
