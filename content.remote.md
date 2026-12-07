@@ -23,46 +23,45 @@ at: 85
 Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway Project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.
 ```
 
-Text Here if needed&nbsp;
+&nbsp;
 
 ```html
 embed: drawpath
 source: coal-map-FINAL.svg
 alt: Route of train line
 dot: true
+caption: 
 ---
 embed: scrollvideo
 source: coal-map-FINAL.svg
-poster:
+poster: coal-map-FINAL.png
 length: 5
 
 ---
 at: 10
 position: right
 
-<p><b>Berkeley</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
-
-<p>Berkeley resident Becca Todd</p>
+<p><b>Rodeo</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
+<p>Berkeley resident Daphney Saviotti</p>
 ---
 at: 35
-position: right
-
-<p><b>Berkeley</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
-<p>Berkeley resident Becca Todd</p>
+position: left
+<p><b>Richmond</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
+<p>Dr. Bart Ostro</p>
 ---
 at: 65
 position: right
 
-<p><b>Oakland</b></p>
-<p><i>“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes.”</i></p> 
-
-<p>Oakland resident Elijah Dove</p> 
----
-at: 80
-position: right
-
 <p><b>Berkeley</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
 <p>Berkeley resident Becca Todd</p>
+
+---
+at: 80
+position: left
+
+<p><b>Oakland</b></p>
+<p><i>“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes.”</i></p> 
+<p>Oakland resident Elijah Dove</p> 
 ```
 
 Title of Film Mini Doc
