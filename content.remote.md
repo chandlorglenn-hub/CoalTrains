@@ -2,7 +2,7 @@ For decades, East Bay communities have faced industrial pollution from congested
 
 Now, a proposed coal export terminal in West Oakland could introduce another source of pollution to the region. The project, involving Oakland Bulk and Oversized Terminal, Insight Terminal Solutions and local developer Phil Tagami, seeks to export up to 20 billion pounds of coal annually.
 
-If built, the West Gateway Project would transport coal through already environmentally burdened East Bay communities, from Rodeo to Oakland, raising concerns about the region’s air quality and public health.
+If built, the West Gateway Project would transport uncovered coal through already environmentally burdened East Bay communities, from Rodeo to Oakland, raising concerns about the region’s air quality and public health.
 
 ```html
 embed: scrollvideo
@@ -110,7 +110,7 @@ style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding:
 “We have a lot of invisible population, and people who are just trying to get by day to day. It's very easy for people to turn a blind eye to the issues that people have just learned to deal with and suffer through.”
 ```
 
-A 2024 UC Davis study estimated that up to 10 coal trains per week could travel through the East Bay. These trains would release fine particulate matter, known as PM2.5, potentially exposing nearby communities to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
+A 2024 UC Davis study estimated that up to 10 uncovered coal trains per week could travel through the East Bay. These trains would release fine particulate matter, known as PM2.5, potentially exposing nearby communities to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
 
 ```html
 size: text
@@ -140,7 +140,9 @@ style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding:
 "CLIMATE AND ENVIRONMENT QUOTE"
 ```
 
-**L**orem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation. If built, the West Gateway Project would become a linchpin for coal transit from Utah mines for use across the Pacific in Asia.&nbsp;
+Since the railroad tracks border the bay, the windy conditions indicate an increased exposure to air pollutants.&nbsp;
+
+&nbsp;
 
 ```js
 size: text
@@ -154,7 +156,7 @@ size: text
 <div style="min-height:785px" id="datawrapper-vis-a1fZA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1fZA/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1fZA"></script><noscript><img src="https://datawrapper.dwcdn.net/a1fZA/full.png" alt="Departure from Average Temperatures in Celsius" /></noscript></div>
 ```
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+The recently signed bill AB40 protects Californians from dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities impacts and develop effective mitigation measures before they are granted approval.
 
 **VOX POP \- ENVIRO AND CLIMATE (Middle Harbor)&nbsp;&nbsp;&nbsp;**
 
