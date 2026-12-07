@@ -203,6 +203,7 @@ caption: image1
 
 ```html
 embed: slideshow
+size: full
 aspect: 3x2
 caption: The morning after, in pictures.
 
@@ -223,7 +224,7 @@ caption: The first inspection.
 Autobiographies Here&nbsp;
 
 ```html
-size: full
+size: text
 embed: image 
 source: bannerdrop-1.jpg
 alt: Photo of group members
