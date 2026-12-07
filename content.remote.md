@@ -1,3 +1,11 @@
+&nbsp;
+
+```html
+<video controls poster="assets/coal-train-poster.png" style="width:100%">
+  <source src="assets/coal-train.mp4" type="video/mp4">
+</video>
+```
+
 For decades, East Bay communities have faced industrial pollution from congested freeways, railways and maritime activity. Exposure to air pollution has been linked to asthma, respiratory illnesses and cancer.
 
 Now, a proposed coal export terminal in West Oakland could introduce another source of pollution to the region. The project, involving Oakland Bulk and Oversized Terminal, Insight Terminal Solutions and local developer Phil Tagami, seeks to export up to 20 billion pounds of coal annually.
@@ -66,7 +74,7 @@ position: center
 <p>Oakland resident Elijah Dove</p> 
 ```
 
-Scrutiny against the coal terminal led to Governor Gavin Newson signing AB40 in September 2026, which requires the West Gateway Project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.&nbsp;
+Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway Project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.&nbsp;
 
 Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal.&nbsp;
 
@@ -110,17 +118,6 @@ style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding:
 “We have a lot of invisible population, and people who are just trying to get by day to day. It's very easy for people to turn a blind eye to the issues that people have just learned to deal with and suffer through.”
 ```
 
-A 2024 UC Davis study estimated that up to 10 uncovered coal trains per week could travel through the East Bay. These trains would release fine particulate matter, known as PM2.5, potentially exposing nearby communities to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
-
-```html
-size: text
-embed: image
-source: ostro800.png
-alt: screenshot of health study
-```
-
-The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents.
-
 **VOX POP \- HEALTH AND COMMUNITY (KEN)&nbsp;&nbsp;**
 
 ```html
@@ -130,7 +127,16 @@ caption: Interview with the station manager.
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-&nbsp;
+A 2024 UC Davis study estimated that up to 10 uncovered coal trains per week could travel through the East Bay. These trains would release fine particulate matter, known as PM2.5, potentially exposing nearby communities to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
+
+```html
+size: text
+embed: image
+source: ostro800.png
+alt: screenshot of health study
+```
+
+The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. The West Okland neighborhoods are historically been dismissed as “[sacrifice zones](https://en.wikipedia.org/wiki/Sacrifice_zone)”
 
 ```html
 embed: pullquote
@@ -140,25 +146,9 @@ style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding:
 "CLIMATE AND ENVIRONMENT QUOTE"
 ```
 
-Since the railroad tracks border the bay, the windy conditions indicate an increased exposure to air pollutants.&nbsp;
+VOX POP \- ENVIRO AND CLIMATE (Middle Harbor)&nbsp;&nbsp;&nbsp;
 
-&nbsp;
-
-```js
-size: text
-<div style="min-height:350px" id="datawrapper-vis-zG99V"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/zG99V/embed.js" charset="utf-8" data-target="#datawrapper-vis-zG99V"></script><noscript><img src="https://datawrapper.dwcdn.net/zG99V/full.png" alt="What does California use for its electricity? (Area Chart)" /></noscript></div>
-```
-
-Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation.
-
-```js
-size: text
-<div style="min-height:785px" id="datawrapper-vis-a1fZA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1fZA/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1fZA"></script><noscript><img src="https://datawrapper.dwcdn.net/a1fZA/full.png" alt="Departure from Average Temperatures in Celsius" /></noscript></div>
-```
-
-The recently signed bill AB40 protects Californians from dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities impacts and develop effective mitigation measures before they are granted approval.
-
-**VOX POP \- ENVIRO AND CLIMATE (Middle Harbor)&nbsp;&nbsp;&nbsp;**
+The shorelines of Alameda and Contra Costa counties are home to tidal marshes, wetlands and recreational parks that provide habitats for migratory birds, fish and other wildlife.
 
 ```html
 size: text
@@ -167,7 +157,32 @@ caption: Interview with the station manager.
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+&nbsp;
+
+```js
+size: text
+<div style="min-height:350px" id="datawrapper-vis-zG99V"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/zG99V/embed.js" charset="utf-8" data-target="#datawrapper-vis-zG99V"></script><noscript><img src="https://datawrapper.dwcdn.net/zG99V/full.png" alt="What does California use for its electricity? (Area Chart)" /></noscript></div>
+```
+
+&nbsp;
+
+```js
+size: text
+<div style="min-height:785px" id="datawrapper-vis-a1fZA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1fZA/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1fZA"></script><noscript><img src="https://datawrapper.dwcdn.net/a1fZA/full.png" alt="Departure from Average Temperatures in Celsius" /></noscript></div>
+```
+
+&nbsp;
+
+```html
+size: text
+caption: Interview with the station manager.
+
+<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+Coal dust released during transportation could settle on vegetation, accumulate in soil or enter the San Francisco Bay through wind dispersal and stormwater runoff. The potential accumulation of coal particles in these environments raises concerns about water quality and the health of aquatic ecosystems.
+
+The recently signed bill AB40 protects Californians from dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities impacts and develop effective mitigation measures before they are granted approval.
 
 ```html
 embed: grid
