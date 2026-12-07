@@ -130,7 +130,8 @@ A 2024 UC Davis study estimated that up to 10 coal trains per week could travel 
 
 The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents.
 
-```
+```html
+size: text
 embed: image
 source: ostro500.png
 ```
@@ -149,7 +150,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 ```js
 size: text
-<div style="min-height:673px" id="datawrapper-vis-zG99V"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/zG99V/embed.js" charset="utf-8" data-target="#datawrapper-vis-zG99V"></script><noscript><img src="https://datawrapper.dwcdn.net/zG99V/full.png" alt="What does California use for its electricity? (Area Chart)" /></noscript></div>
+<div style="min-height:350px" id="datawrapper-vis-zG99V"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/zG99V/embed.js" charset="utf-8" data-target="#datawrapper-vis-zG99V"></script><noscript><img src="https://datawrapper.dwcdn.net/zG99V/full.png" alt="What does California use for its electricity? (Area Chart)" /></noscript></div>
 ```
 
 Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation.
@@ -238,8 +239,9 @@ caption: The first inspection.
 Autobiographies Here&nbsp;
 
 ```html
-embed: image
-source: ##
+size: text
+embed: image 
+source: bannerdrop-1.jpg
 alt: Photo of group members
 caption: Photo of group members
 ```
