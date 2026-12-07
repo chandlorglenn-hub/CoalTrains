@@ -27,12 +27,12 @@ Text Here if needed&nbsp;
 
 ```html
 embed: drawpath
-source: coal-train.svg
+source: coal-map-FINAL.svg
 alt: Route of train line
 dot: true
 ---
 embed: scrollvideo
-source: coal-train.svg
+source: coal-map-FINAL.svg
 poster:
 length: 5
 
@@ -65,7 +65,7 @@ position: right
 <p>Berkeley resident Becca Todd</p>
 ```
 
-**Title of Film Mini Doc**
+Title of Film Mini Doc
 
 ```
 size: text
