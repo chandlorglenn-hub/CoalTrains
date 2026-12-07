@@ -43,25 +43,25 @@ length: 5
 at: 10
 position: right
 
-<p><b>Rodeo</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
+<p style="font-family:'Fjalla One';"><b>Rodeo</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
 <p>Berkeley resident Daphney Saviotti</p>
 ---
 at: 35
 position: left
-<p><b>Richmond</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
+<p style="font-family:'Fjalla One';"><b>Richmond</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
 <p>Dr. Bart Ostro</p>
 ---
 at: 60
 position: right
 
-<p><b>Berkeley</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
+<p style="font-family:'Fjalla One';"><b>Berkeley</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
 <p>Berkeley resident Becca Todd</p>
 
 ---
 at: 85
 position: left
 
-<p><b>Oakland</b></p>
+<p style="font-family:'Fjalla One';"><b>Oakland</b></p>
 <p><i>“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes.”</i></p> 
 <p>Oakland resident Elijah Dove</p> 
 ```
