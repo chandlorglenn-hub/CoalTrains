@@ -31,6 +31,11 @@ source: coal-map-FINAL.svg
 alt: Route of train line
 dot: true
 caption: 
+
+---
+embed: image
+source: coal-map-FINAL.png
+
 ---
 embed: scrollvideo
 source: coal-map-FINAL.svg
@@ -66,7 +71,7 @@ position: left
 
 **Title of Film Mini Doc**
 
-```
+```html
 size: text
 caption: Interview with the station manager.
 
@@ -159,18 +164,17 @@ rows: 2
 aspect: 3x2
 
 ---
-embed: modal
-id: breakaway
-label: Click Here
-image: clips/bannerdrop-1.jpg
-poster: clips/bannerdrop-1.jpg
+embed: image
+source: bannerdrop-1.jpg
 alt: image1
 caption: image1
+
 ---
 embed: image
 source: bannerdrop-1.jpg
 alt: image1
 caption: image1
+
 ---
 embed: image
 source: bannerdrop-1.jpg
@@ -196,10 +200,25 @@ alt: image1
 caption: image1
 ```
 
-&nbsp;
+**Slideshow Option**
 
 ```html
+embed: slideshow
+aspect: 3x2
+caption: The morning after, in pictures.
 
+---
+image: yard-1.jpg
+alt: The empty yard at dawn
+caption: Where the car had been parked.
+credit: Photo by Jane Doe
+
+---
+image: yard-2.jpg
+alt: A worker inspects the track
+caption: The first inspection.
+
+---
 ```
 
 &nbsp;
@@ -217,7 +236,10 @@ Qianshan Weng is a first-year journalism student… Social Media handle
 Mary Mijares is a first-year journalism student… Social Media handle
 
 ```html
-
+embed: image
+source: ##
+alt: Photo of group members
+caption: Photo of group members
 ```
 
 &nbsp;
