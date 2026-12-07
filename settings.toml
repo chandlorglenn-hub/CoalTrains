@@ -38,7 +38,7 @@ screen_opacity = 0.45
 # Where the title sits: top-left, top-center, top-right, middle-left,
 # middle-center, middle-right, bottom-left, bottom-center, bottom-right.
 align = "middle-center"
-title_font = "Quattrocento"
+title_font = "Fjalla One"
 title_size = "5.5rem"
 title_weight = 700
 title_color = "#ffffff"
