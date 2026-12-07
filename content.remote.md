@@ -167,8 +167,6 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 ```
 embed: modal 
 id: photo1
-label: video
-title: 
 video: https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc
 ```
 
