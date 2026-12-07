@@ -4,6 +4,7 @@
 
 
 embed: video
+size: text
 source: coal_train_v2_smoke_city.mp4
 size: full
 caption: COAL TRAIN 
@@ -123,13 +124,13 @@ Now as the Bay sees more extreme weather patterns, wildfires, and heat, the addi
 
 ```html
 embed: pullquote
-cite: Director of Research, Evaluation, and Community Health at Baywell Health Community, Reginauld Jackson 
+cite: Rodeo resident Daphney Saviotti
 style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
 
-“We have a lot of invisible population, and people who are just trying to get by day to day. It's very easy for people to turn a blind eye to the issues that people have just learned to deal with and suffer through.”
+“I grew up a few blocks from the Rodeo refinery. The smokestacks were simply part of the landscape—ordinary, unquestioned. That normalcy began to crack when my brother and I routinely woke in the middle of the night, gasping for air from asthma attacks. ”
 ```
 
-**VOX POP \- HEALTH AND COMMUNITY (KEN)&nbsp;&nbsp;**
+VOX POP \- HEALTH AND COMMUNITY (KEN)&nbsp;&nbsp;
 
 ```html
 size: text
@@ -171,8 +172,6 @@ caption: Interview with the station manager.
 Along Richmond’s shoreline, the tidal marshes and mudflats provide habitat for native species such as the California black rail, red knot and federally endangered California Ridgway’s rail.
 
 In West Oakland, the Middle Harbor Basin serves as an ecological reserve for marine species, including Dungeness crab, Pacific herring and anchovies. The shoreline also provides feeding grounds for California least terns and brown pelicans.
-
-&nbsp;
 
 ```js
 size: text
