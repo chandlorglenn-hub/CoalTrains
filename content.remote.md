@@ -186,51 +186,6 @@ size: text
 The recently signed bill AB40 protects Californians from dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities impacts and develop effective mitigation measures before they are granted approval.
 
 ```html
-embed: grid
-columns: 3
-rows: 2
-aspect: 3x2
-
----
-embed: image
-source: bannerdrop-1.jpg
-alt: image1
-caption: image1
-
----
-embed: image
-source: bannerdrop-1.jpg
-alt: image1
-caption: image1
-
----
-embed: image
-source: bannerdrop-1.jpg
-alt: image1
-caption: image1
-
----
-embed: image
-source: bannerdrop-1.jpg
-alt: image1
-caption: image1
-
----
-embed: image
-source: bannerdrop-1.jpg
-alt: image1
-caption: image1
-
----
-embed: image
-source: bannerdrop-1.jpg
-alt: image1
-caption: image1
-```
-
-&nbsp;
-
-```html
 embed: slideshow
 size: full
 aspect: 3x2
