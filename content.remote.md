@@ -93,7 +93,8 @@ columns: 3
 aspect: 3x2
 ---
 embed: video
-source: <iframe width="560" height="315" src="https://www.youtube.com/embed/eelfrHtmk68?si=o7KTo6u6cTcwp9kY" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+source: <a href="https://www.youtube.com/watch?v=TfmyO7R_xrY&time_continue=1&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fchandlorglenn-hub.github.io%2F">Video Option 1</a> 
+
 caption: Vox Pop: Health 
 ---
 embed: video 
@@ -105,7 +106,7 @@ source: <iframe width="560" height="315" src="https://www.youtube.com/embed/_yso
 caption: Vox Pop: Environment
 ```
 
-**Health**
+Health
 
 A 2024 UC Davis study estimated that up to 10 coal trains per week could travel through the East Bay. These trains would release fine particulate matter, known as PM2.5, potentially exposing nearby communities to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
 
