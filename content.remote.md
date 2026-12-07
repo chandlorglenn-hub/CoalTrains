@@ -46,6 +46,8 @@ length: 5
 at: 10
 position: right
 
+<p style="font-family: 'Fjalla One',sans-serif;"><b>Rodeo</b></p> 
+
 <p><b>Rodeo</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
 <p>Berkeley resident Daphney Saviotti</p>
 ---
@@ -69,7 +71,7 @@ position: left
 <p>Oakland resident Elijah Dove</p> 
 ```
 
-**Title of Film Mini Doc**
+Title of Film Mini Doc
 
 ```html
 size: text
@@ -228,11 +230,14 @@ caption: The first inspection.
 ---
 ```
 
-&nbsp;
-
 **Autobiographies Here**&nbsp;
 
-&nbsp;
+```html
+embed: image
+source: ##
+alt: Photo of group members
+caption: Photo of group members
+```
 
 Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at…
 
@@ -243,13 +248,6 @@ Chandlor Henderson is a first-year journalism student… Social Media handle
 Qianshan Weng is a first-year journalism student… Social Media handle
 
 Mary Mijares is a first-year journalism student… Social Media handle
-
-```html
-embed: image
-source: ##
-alt: Photo of group members
-caption: Photo of group members
-```
 
 &nbsp;
 
