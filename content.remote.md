@@ -27,14 +27,14 @@ Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in 
 
 ```html
 embed: drawpath
-source: map-coal.svg
+source: coal-map-FINAL.svg
 alt: Route of train line
 dot: true
 caption: caption here
 
 ---
 embed: scrollvideo
-source: map-coal.svg
+source: coal-map-FINAL.svg
 poster: coal-map-FINAL.png
 length: 5
 
