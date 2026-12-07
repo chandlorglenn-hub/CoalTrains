@@ -46,10 +46,6 @@ length: 5
 at: 10
 position: right
 
-<p style="font-family: 'Bebas Neue';"><b>RODEO</b></p>
-
-<p style="font-family:'Fjalla One',sans-serif;"><b>Rodeo</b></p> 
-
 <p><b>Rodeo</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
 <p>Berkeley resident Daphney Saviotti</p>
 ---
@@ -133,6 +129,12 @@ style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding:
 A 2024 UC Davis study estimated that up to 10 coal trains per week could travel through the East Bay. These trains would release fine particulate matter, known as PM2.5, potentially exposing nearby communities to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
 
 The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents.
+
+```
+
+```
+
+&nbsp;
 
 ```html
 embed: pullquote
@@ -219,7 +221,7 @@ aspect: 3x2
 caption: The morning after, in pictures.
 
 ---
-image: yard-1.jpg
+image: bannerdrop-1.jpg
 alt: The empty yard at dawn
 caption: Where the car had been parked.
 credit: Photo by Jane Doe
@@ -249,7 +251,7 @@ Chandlor Henderson is a first-year journalism student… Social Media handle
 
 Qianshan Weng is a first-year journalism student… Social Media handle
 
-Mary Mijares is a first-year journalism student… Social Media handle
+Mary Mijares is a first-year journalism student, reporting at the intersection of rights, climate, and corporate accountability. Follow her at… Social Media handle
 
 &nbsp;
 
