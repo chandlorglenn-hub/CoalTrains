@@ -132,7 +132,7 @@ The study also identified racial disparities in projected pollution exposure. Hi
 
 ```
 embed: image
-source: ostro.png
+source: ostro500.png
 ```
 
 &nbsp;
