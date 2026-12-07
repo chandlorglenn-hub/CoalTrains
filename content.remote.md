@@ -46,7 +46,7 @@ length: 5
 at: 10
 position: right
 
-<p style="font-family: 'Bebas Neue', sans-serif;">RODEO</p>
+<p style="font-family: 'Bebas Neue';"><b>RODEO</b></p>
 
 <p style="font-family:'Fjalla One',sans-serif;"><b>Rodeo</b></p> 
 
