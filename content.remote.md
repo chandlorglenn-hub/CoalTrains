@@ -214,7 +214,7 @@ alt: image1
 caption: image1
 ```
 
-**Slideshow Option**
+&nbsp;
 
 ```html
 embed: slideshow
@@ -235,7 +235,7 @@ caption: The first inspection.
 ---
 ```
 
-**Autobiographies Here**&nbsp;
+Autobiographies Here&nbsp;
 
 ```html
 embed: image
