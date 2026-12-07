@@ -100,7 +100,8 @@ columns: 3
 aspect: 3x2
 ---
 embed: video
-source: <a href="https://www.youtube.com/watch?v=TfmyO7R_xrY&time_continue=1&source_ve_path=NzY3NTg&embeds_referring_euri=https%3A%2F%2Fchandlorglenn-hub.github.io%2F">Video Option 1</a> 
+
+<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 caption: Vox Pop: Health 
 ---
