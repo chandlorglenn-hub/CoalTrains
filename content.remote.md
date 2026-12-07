@@ -162,6 +162,47 @@ caption: Interview with the station manager.
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
+&nbsp;
+
+```
+embed: modal 
+id: photo1
+label: video
+title: 
+video: https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc
+```
+
+&nbsp;
+
+&nbsp;
+
+```html
+<div class="story-embed__media"><div class="story-grid story-grid--aspect" style="--grid-cols:3;--grid-gap:1rem;--grid-aspect:3 / 2"><div class="story-grid__cell"><figure class="story-embed story-embed--large story-embed--image">
+<div class="story-embed__media"><img data-bs-toggle="modal" data-bs-target="#photo1" src="assets/_img/bannerdrop-1-1284ca1f-1200.webp" srcset="assets/_img/bannerdrop-1-1284ca1f-480.webp 480w, assets/_img/bannerdrop-1-1284ca1f-800.webp 800w, assets/_img/bannerdrop-1-1284ca1f-1200.webp 1200w, assets/_img/bannerdrop-1-1284ca1f-1600.webp 1600w, assets/_img/bannerdrop-1-1284ca1f-2000.webp 2000w, assets/_img/bannerdrop-1-1284ca1f-2400.webp 2400w" sizes="(max-width: 767px) 100vw, min(100vw, 1024px)" width="3936" height="2624" alt="image1" loading="lazy" decoding="async"></div>
+<figcaption class="story-embed__caption"><span class="story-embed__caption-text">image1</span></figcaption>
+</figure></div><div class="story-grid__cell"><figure class="story-embed story-embed--large story-embed--image">
+<div class="story-embed__media"><img src="assets/_img/bannerdrop-1-1284ca1f-1200.webp" srcset="assets/_img/bannerdrop-1-1284ca1f-480.webp 480w, assets/_img/bannerdrop-1-1284ca1f-800.webp 800w, assets/_img/bannerdrop-1-1284ca1f-1200.webp 1200w, assets/_img/bannerdrop-1-1284ca1f-1600.webp 1600w, assets/_img/bannerdrop-1-1284ca1f-2000.webp 2000w, assets/_img/bannerdrop-1-1284ca1f-2400.webp 2400w" sizes="(max-width: 767px) 100vw, min(100vw, 1024px)" width="3936" height="2624" alt="image1" loading="lazy" decoding="async"></div>
+<figcaption class="story-embed__caption"><span class="story-embed__caption-text">image1</span></figcaption>
+</figure></div><div class="story-grid__cell"><figure class="story-embed story-embed--large story-embed--image">
+<div class="story-embed__media"><img src="assets/_img/bannerdrop-1-1284ca1f-1200.webp" srcset="assets/_img/bannerdrop-1-1284ca1f-480.webp 480w, assets/_img/bannerdrop-1-1284ca1f-800.webp 800w, assets/_img/bannerdrop-1-1284ca1f-1200.webp 1200w, assets/_img/bannerdrop-1-1284ca1f-1600.webp 1600w, assets/_img/bannerdrop-1-1284ca1f-2000.webp 2000w, assets/_img/bannerdrop-1-1284ca1f-2400.webp 2400w" sizes="(max-width: 767px) 100vw, min(100vw, 1024px)" width="3936" height="2624" alt="image1" loading="lazy" decoding="async"></div>
+<figcaption class="story-embed__caption"><span class="story-embed__caption-text">image1</span></figcaption>
+</figure></div><div class="story-grid__cell"><figure class="story-embed story-embed--large story-embed--image">
+<div class="story-embed__media"><img src="assets/_img/bannerdrop-1-1284ca1f-1200.webp" srcset="assets/_img/bannerdrop-1-1284ca1f-480.webp 480w, assets/_img/bannerdrop-1-1284ca1f-800.webp 800w, assets/_img/bannerdrop-1-1284ca1f-1200.webp 1200w, assets/_img/bannerdrop-1-1284ca1f-1600.webp 1600w, assets/_img/bannerdrop-1-1284ca1f-2000.webp 2000w, assets/_img/bannerdrop-1-1284ca1f-2400.webp 2400w" sizes="(max-width: 767px) 100vw, min(100vw, 1024px)" width="3936" height="2624" alt="image1" loading="lazy" decoding="async"></div>
+<figcaption class="story-embed__caption"><span class="story-embed__caption-text">image1</span></figcaption>
+</figure></div><div class="story-grid__cell"><figure class="story-embed story-embed--large story-embed--image">
+<div class="story-embed__media"><img src="assets/_img/bannerdrop-1-1284ca1f-1200.webp" srcset="assets/_img/bannerdrop-1-1284ca1f-480.webp 480w, assets/_img/bannerdrop-1-1284ca1f-800.webp 800w, assets/_img/bannerdrop-1-1284ca1f-1200.webp 1200w, assets/_img/bannerdrop-1-1284ca1f-1600.webp 1600w, assets/_img/bannerdrop-1-1284ca1f-2000.webp 2000w, assets/_img/bannerdrop-1-1284ca1f-2400.webp 2400w" sizes="(max-width: 767px) 100vw, min(100vw, 1024px)" width="3936" height="2624" alt="image1" loading="lazy" decoding="async"></div>
+<figcaption class="story-embed__caption"><span class="story-embed__caption-text">image1</span></figcaption>
+</figure></div><div class="story-grid__cell"><figure class="story-embed story-embed--large story-embed--image">
+<div class="story-embed__media"><img src="assets/_img/bannerdrop-1-1284ca1f-1200.webp" srcset="assets/_img/bannerdrop-1-1284ca1f-480.webp 480w, assets/_img/bannerdrop-1-1284ca1f-800.webp 800w, assets/_img/bannerdrop-1-1284ca1f-1200.webp 1200w, assets/_img/bannerdrop-1-1284ca1f-1600.webp 1600w, assets/_img/bannerdrop-1-1284ca1f-2000.webp 2000w, assets/_img/bannerdrop-1-1284ca1f-2400.webp 2400w" sizes="(max-width: 767px) 100vw, min(100vw, 1024px)" width="3936" height="2624" alt="image1" loading="lazy" decoding="async"></div>
+<figcaption class="story-embed__caption"><span class="story-embed__caption-text">image1</span></figcaption>
+</figure></div></div></div>
+
+```
+
+&nbsp;
+
+&nbsp;
+
 ```html
 embed: grid
 columns: 3
