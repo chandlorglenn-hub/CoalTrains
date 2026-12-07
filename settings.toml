@@ -4,7 +4,7 @@
 # be public "Anyone with the link". To rebuild site, Actions > "Run workflow"
 content_url = "https://docs.google.com/document/d/1GPWFGKaeSK8gqoO6vw7wVLaOIoX8zv42/edit?usp=sharing&ouid=113980566059518558627&rtpof=true&sd=true"
 title = "Are Coal Trains Coming to the Bay Area?"
-tagline = ##
+tagline = 
 byline = "Nichelle Wong, Qianshan Weng, Emily Teronio Molina, Chandlor Henderson, Mary Mijares"
 date = "December 8, 2026"
 # Short summary used by search engines and social media previews.
