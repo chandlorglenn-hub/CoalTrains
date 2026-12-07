@@ -131,7 +131,8 @@ A 2024 UC Davis study estimated that up to 10 coal trains per week could travel 
 The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents.
 
 ```
-
+embed: image
+source: ostro.png
 ```
 
 &nbsp;
