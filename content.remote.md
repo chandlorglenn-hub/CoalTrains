@@ -10,17 +10,21 @@ source: coalstepper_optimized.mp4
 poster: 
 length: 5
 ---
-at: 15
+at: 10
 
 For over a decade, Oakland residents have opposed the proposed coal terminal in West Oakland because of its potential environmental and health risks. But in July 2026, President Donald Trump committed $75 million to the West Oakland Terminal (OBOT).
 ---
-at: 50
+at: 35
 
 Residents express concern over exposure to dust from open-air coal trains and their presence in Black and brown communities. Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal.
 ---
-at: 85
+at: 60
 
 Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway Project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.
+---
+at: 85
+
+On Oct. 30, developers filed for permits.
 ```
 
 &nbsp;
@@ -100,12 +104,15 @@ columns: 3
 aspect: 3x2
 ---
 <iframe width="560" height="315" src="https://www.youtube.com/embed/iwd8N6K-sLk?si=SPTt5bO6tOXDBnh7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 caption: Vox Pop: Community 
 ---
 <iframe width="560" height="315" src="https://www.youtube.com/embed/iwd8N6K-sLk?si=SPTt5bO6tOXDBnh7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 caption: Vox Pop: Community 
 ---
 <iframe width="560" height="315" src="https://www.youtube.com/embed/_ysomCGaZLw?si=OPrZcND661P8V3sr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 caption: Vox Pop: Environment
 ```
 
@@ -224,6 +231,8 @@ caption: The first inspection.
 &nbsp;
 
 **Autobiographies Here**&nbsp;
+
+&nbsp;
 
 Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at…
 
