@@ -101,9 +101,8 @@ aspect: 3x2
 ---
 embed: video
 
-<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-caption: Vox Pop: Health 
+source: <iframe width="560" height="315" src="https://www.youtube.com/embed/iwd8N6K-sLk?si=SPTt5bO6tOXDBnh7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+caption: Vox Pop: Community 
 ---
 embed: video 
 source: <iframe width="560" height="315" src="https://www.youtube.com/embed/iwd8N6K-sLk?si=SPTt5bO6tOXDBnh7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
