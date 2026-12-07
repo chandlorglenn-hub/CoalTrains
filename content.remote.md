@@ -64,7 +64,7 @@ position: left
 <p>Oakland resident Elijah Dove</p> 
 ```
 
-Title of Film Mini Doc
+**Title of Film Mini Doc**
 
 ```
 size: text
@@ -160,6 +160,7 @@ aspect: 3x2
 ---
 embed: modal
 id: breakaway
+label: Click Here
 image: clips/bannerdrop-1.jpg
 poster: clips/bannerdrop-1.jpg
 alt: image1
@@ -202,25 +203,17 @@ caption: image1
 
 &nbsp;
 
-**Autobiographies Here&nbsp;**
+**Autobiographies Here**&nbsp;
 
 Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at…
 
-&nbsp;
-
-Mary Mijares is a first-year journalism student… Social Media handle
-
-&nbsp;
-
 Nichelle Wong is a first-year journalism student… Social Media handle
-
-&nbsp;
 
 Chandlor Henderson is a first-year journalism student… Social Media handle
 
-&nbsp;
-
 Qianshan Weng is a first-year journalism student… Social Media handle
+
+Mary Mijares is a first-year journalism student… Social Media handle
 
 ```html
 
