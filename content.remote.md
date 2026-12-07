@@ -2,9 +2,12 @@
 
 ```html
 
-<video controls poster="assets/coal-train-poster.png" style="width:100%">
-  <source src="assets/coal-train.mp4" type="video/mp4">
-</video>
+
+embed: video
+source: coal_train_v2_smoke_city.mp4
+size: full
+caption: COAL TRAIN
+
 
 ```
 
@@ -99,6 +102,8 @@ The application process of the West Coal Terminal is complicated.&nbsp;
 
 Before the funding, however, opposition to the terminal had been ongoing for years. Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
 
+Below are the stories of those who’ve been fighting for years against the coal terminal.
+
 **VOX POP \- NO COAL IN OAKLAND (BONNIE)&nbsp;&nbsp;**
 
 ```html
@@ -110,7 +115,9 @@ caption: Interview with the station manager.
 
 &nbsp;
 
-The dista
+The path of the uncovered coal trains interconnect multiple cities throughout Alameda and Contra Costa counties.&nbsp;
+
+Now as the Bay sees more extreme weather patterns, wildfires, and heat, the addition of pollution from uncovered coal trains adds another layer of environmental and health risks in the area.&nbsp;
 
 ```html
 embed: pullquote
@@ -138,7 +145,7 @@ source: ostro800.png
 alt: screenshot of health study
 ```
 
-The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. The West Oakland neighborhoods are historically been seen as “[sacrifice zones](https://en.wikipedia.org/wiki/Sacrifice_zone).”
+The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. The West Oakland neighborhoods have historically been seen as “[sacrifice zones](https://en.wikipedia.org/wiki/Sacrifice_zone).”
 
 ```html
 embed: pullquote
@@ -159,7 +166,11 @@ caption: Interview with the station manager.
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-Coal dust released during transportation could settle on vegetation, accumulate in soil or enter the San Francisco Bay through wind dispersal and stormwater runoff. The potential accumulation of coal particles in these environments raises concerns about water quality and the health of aquatic ecosystems.
+Along Richmond’s shoreline, the tidal marshes and mudflats provide habitat for native species such as the California black rail, red knot and federally endangered California Ridgway’s rail.
+
+In West Oakland, the Middle Harbor Basin serves as an ecological reserve for marine species, including Dungeness crab, Pacific herring and anchovies. The shoreline also provides feeding grounds for California least terns and brown pelicans.
+
+&nbsp;
 
 ```js
 size: text
@@ -168,7 +179,9 @@ size: text
 
 &nbsp;
 
-For example,&nbsp;
+Coal dust released from uncovered trains could settle on marsh vegetation, enter waterways and accumulate in marine sediment, potentially affecting the habitats and food sources these species rely on.
+
+&nbsp;
 
 ```js
 size: text
