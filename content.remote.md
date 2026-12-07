@@ -116,8 +116,6 @@ caption: Interview with the station manager.
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-&nbsp;
-
 The path of the uncovered coal trains interconnect multiple cities throughout Alameda and Contra Costa counties.&nbsp;
 
 Now as the Bay sees more extreme weather patterns, wildfires, and heat, the addition of pollution from uncovered coal trains adds another layer of environmental and health risks in the area.&nbsp;
@@ -178,11 +176,7 @@ size: text
 <div style="min-height:350px" id="datawrapper-vis-zG99V"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/zG99V/embed.js" charset="utf-8" data-target="#datawrapper-vis-zG99V"></script><noscript><img src="https://datawrapper.dwcdn.net/zG99V/full.png" alt="What does California use for its electricity? (Area Chart)" /></noscript></div>
 ```
 
-&nbsp;
-
 Coal dust released from uncovered trains could settle on marsh vegetation, enter waterways and accumulate in marine sediment, potentially affecting the habitats and food sources these species rely on.
-
-&nbsp;
 
 ```js
 size: text
