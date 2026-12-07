@@ -163,12 +163,10 @@ aspect: 3x2
 ---
 embed: modal
 id: breakaway
-label: watch this vid
-image: bannerdrop-1.jpg
+image: clips/bannerdrop-1.jpg
+poster: clips/bannerdrop-1.jpg
 alt: image1
 caption: image1
-poster: bannerdrop-1.jpg
-
 ---
 embed: image
 source: bannerdrop-1.jpg
@@ -199,7 +197,15 @@ alt: image1
 caption: image1
 ```
 
-Autobiographies Here&nbsp;
+&nbsp;
+
+```html
+
+```
+
+&nbsp;
+
+**Autobiographies Here&nbsp;**
 
 Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at…
 
