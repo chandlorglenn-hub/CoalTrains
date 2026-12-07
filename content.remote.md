@@ -1,9 +1,11 @@
 &nbsp;
 
 ```html
+
 <video controls poster="assets/coal-train-poster.png" style="width:100%">
   <source src="assets/coal-train.mp4" type="video/mp4">
 </video>
+
 ```
 
 For decades, East Bay communities have faced industrial pollution from congested freeways, railways and maritime activity. Exposure to air pollution has been linked to asthma, respiratory illnesses and cancer.
@@ -93,8 +95,6 @@ caption: Interview with the station manager.
 <iframe src="https://timeline.knightlab.com/ng/embed/?src=at%3A%2F%2Fdid%3Aplc%3Abtidastezbktttrg2thdcrbq%2Fcom.knightlab.timeline%2Fmx1m3oegfx1o&plc=https%3A%2F%2Fplc.directory&resolver=https%3A%2F%2Fbsky.social" width="65%" height="650" frameborder="0" allowfullscreen></iframe>
 ```
 
-&nbsp;
-
 The application process of the West Coal Terminal is complicated.&nbsp;
 
 Before the funding, however, opposition to the terminal had been ongoing for years. Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
@@ -109,6 +109,8 @@ caption: Interview with the station manager.
 ```
 
 &nbsp;
+
+The dista
 
 ```html
 embed: pullquote
@@ -136,7 +138,7 @@ source: ostro800.png
 alt: screenshot of health study
 ```
 
-The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. The West Okland neighborhoods are historically been dismissed as “[sacrifice zones](https://en.wikipedia.org/wiki/Sacrifice_zone)”
+The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. The West Oakland neighborhoods are historically been seen as “[sacrifice zones](https://en.wikipedia.org/wiki/Sacrifice_zone).”
 
 ```html
 embed: pullquote
@@ -146,7 +148,7 @@ style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding:
 "CLIMATE AND ENVIRONMENT QUOTE"
 ```
 
-VOX POP \- ENVIRO AND CLIMATE (Middle Harbor)&nbsp;&nbsp;&nbsp;
+**VOX POP \- ENVIRO AND CLIMATE (Middle Harbor)&nbsp;&nbsp;&nbsp;**
 
 The shorelines of Alameda and Contra Costa counties are home to tidal marshes, wetlands and recreational parks that provide habitats for migratory birds, fish and other wildlife.
 
@@ -157,7 +159,7 @@ caption: Interview with the station manager.
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-&nbsp;
+Coal dust released during transportation could settle on vegetation, accumulate in soil or enter the San Francisco Bay through wind dispersal and stormwater runoff. The potential accumulation of coal particles in these environments raises concerns about water quality and the health of aquatic ecosystems.
 
 ```js
 size: text
@@ -166,21 +168,12 @@ size: text
 
 &nbsp;
 
+For example,&nbsp;
+
 ```js
 size: text
 <div style="min-height:785px" id="datawrapper-vis-a1fZA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1fZA/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1fZA"></script><noscript><img src="https://datawrapper.dwcdn.net/a1fZA/full.png" alt="Departure from Average Temperatures in Celsius" /></noscript></div>
 ```
-
-&nbsp;
-
-```html
-size: text
-caption: Interview with the station manager.
-
-<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-```
-
-Coal dust released during transportation could settle on vegetation, accumulate in soil or enter the San Francisco Bay through wind dispersal and stormwater runoff. The potential accumulation of coal particles in these environments raises concerns about water quality and the health of aquatic ecosystems.
 
 The recently signed bill AB40 protects Californians from dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities impacts and develop effective mitigation measures before they are granted approval.
 
