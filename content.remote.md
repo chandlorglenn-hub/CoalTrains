@@ -80,14 +80,6 @@ caption: Interview with the station manager.
 
 Description of the video: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. This is Mary’s copy of the code.&nbsp;
 
-```html
-embed: pullquote
-cite: person here 
-style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
-
-"Compelling quote here"
-```
-
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.&nbsp;
 
 ```html
@@ -133,7 +125,7 @@ The study also identified racial disparities in projected pollution exposure. Hi
 ```html
 size: text
 embed: image
-source: ostro500.png
+source: ostro.png
 ```
 
 &nbsp;
@@ -161,14 +153,6 @@ size: text
 ```
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
-
-```html
-embed: pullquote
-cite: Jane Doe
-style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
-
-Something about climate, etc. etc. 
-```
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
@@ -239,7 +223,7 @@ caption: The first inspection.
 Autobiographies Here&nbsp;
 
 ```html
-size: text
+size: full
 embed: image 
 source: bannerdrop-1.jpg
 alt: Photo of group members
