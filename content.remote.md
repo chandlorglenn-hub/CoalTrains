@@ -85,6 +85,10 @@ caption: Interview with the station manager.
 <iframe src="https://timeline.knightlab.com/ng/embed/?src=at%3A%2F%2Fdid%3Aplc%3Abtidastezbktttrg2thdcrbq%2Fcom.knightlab.timeline%2Fmx1m3oegfx1o&plc=https%3A%2F%2Fplc.directory&resolver=https%3A%2F%2Fbsky.social" width="65%" height="650" frameborder="0" allowfullscreen></iframe>
 ```
 
+&nbsp;
+
+The application process of the West Coal Terminal is complicated.&nbsp;
+
 Before the funding, however, opposition to the terminal had been ongoing for years. Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
 
 **VOX POP \- NO COAL IN OAKLAND (BONNIE)&nbsp;&nbsp;**
