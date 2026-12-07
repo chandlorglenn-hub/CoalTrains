@@ -6,7 +6,9 @@
 embed: video
 source: coal_train_v2_smoke_city.mp4
 size: full
-caption: COAL TRAIN
+caption: COAL TRAIN 
+animation by Chandlor Henderson
+graphic by Mary Mijares
 
 
 ```
