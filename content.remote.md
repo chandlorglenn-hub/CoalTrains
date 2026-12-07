@@ -46,7 +46,8 @@ length: 5
 at: 10
 position: right
 
-<p style="font-family: 'Fjalla One', sans-serif;">RODEO</p>
+<p style="font-family: 'Bebas Neue', sans-serif;">RODEO</p>
+
 <p style="font-family:'Fjalla One',sans-serif;"><b>Rodeo</b></p> 
 
 <p><b>Rodeo</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
