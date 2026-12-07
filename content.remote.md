@@ -10,21 +10,18 @@ source: coalstepper_optimized.mp4
 poster: 
 length: 5
 ---
-at: 10
+at: 25
 
-For over a decade, Oakland residents have opposed the proposed coal terminal in West Oakland because of its potential environmental and health risks. But in July 2026, President Donald Trump committed $75 million to the West Oakland Terminal (OBOT).
+For over a decade, Oakland residents have opposed the proposed coal terminal in West Oakland because of its potential environmental and health risks. 
 ---
-at: 35
+at: 50
 
-Residents express concern over exposure to dust from open-air coal trains and their presence in Black and brown communities. Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal.
+But in July 2026, President Donald Trump committed $75 million to the West Oakland Terminal (OBOT). Soon after, developers filed for permits to begin construction. 
+
 ---
-at: 60
+at: 75
 
-Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway Project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.
----
-at: 85
-
-On Oct. 30, developers filed for permits.
+Residents express concern over exposure to dust from open-air coal trains and their presence in Black and brown communities. 
 ```
 
 &nbsp;
@@ -69,43 +66,34 @@ position: left
 <p>Oakland resident Elijah Dove</p> 
 ```
 
-Title of Film Mini Doc
+Scrutiny against the coal terminal led to Governor Gavin Newson signing AB40 in September 2026, which requires the West Gateway Project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.&nbsp;
+
+Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal.&nbsp;
+
+**VOX POP \- LEGAL (MEGAN)**
 
 ```html
-size: large
+size: text
 caption: Interview with the station manager.
 
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-Description of the video: Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. This is Mary’s copy of the code.&nbsp;
-
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.&nbsp;
+**TIMELINE**
 
 ```html
 <iframe src="https://timeline.knightlab.com/ng/embed/?src=at%3A%2F%2Fdid%3Aplc%3Abtidastezbktttrg2thdcrbq%2Fcom.knightlab.timeline%2Fmx1m3oegfx1o&plc=https%3A%2F%2Fplc.directory&resolver=https%3A%2F%2Fbsky.social" width="65%" height="650" frameborder="0" allowfullscreen></iframe>
 ```
 
-**Mini Videos&nbsp;**
+Before the funding, however, opposition to the terminal had been ongoing for years. Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
 
-Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.
+**VOX POP \- NO COAL IN OAKLAND (BONNIE)&nbsp;&nbsp;**
 
 ```html
-embed: grid
-columns: 3
-aspect: 3x2
----
-<iframe width="560" height="315" src="https://www.youtube.com/embed/iwd8N6K-sLk?si=SPTt5bO6tOXDBnh7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+size: text
+caption: Interview with the station manager.
 
-caption: Vox Pop: Community 
----
-<iframe width="560" height="315" src="https://www.youtube.com/embed/iwd8N6K-sLk?si=SPTt5bO6tOXDBnh7" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-caption: Vox Pop: Community 
----
-<iframe width="560" height="315" src="https://www.youtube.com/embed/_ysomCGaZLw?si=OPrZcND661P8V3sr" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-caption: Vox Pop: Environment
+<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
@@ -120,15 +108,34 @@ style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding:
 
 A 2024 UC Davis study estimated that up to 10 coal trains per week could travel through the East Bay. These trains would release fine particulate matter, known as PM2.5, potentially exposing nearby communities to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
 
-The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents.
-
 ```html
 size: text
 embed: image
 source: ostro800.png
 ```
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation. If built, the West Gateway Project would become a linchpin for coal transit from Utah mines for use across the Pacific in Asia.&nbsp;
+The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents.
+
+**VOX POP \- HEALTH AND COMMUNITY (KEN)&nbsp;&nbsp;**
+
+```html
+size: text
+caption: Interview with the station manager.
+
+<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+&nbsp;
+
+```html
+embed: pullquote
+cite: CLIMATE AND ENVIRONMENT 
+style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
+
+"CLIMATE AND ENVIRONMENT QUOTE"
+```
+
+**L**orem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Ut enim ad minim veniam, quis nostrud exercitation. If built, the West Gateway Project would become a linchpin for coal transit from Utah mines for use across the Pacific in Asia.&nbsp;
 
 ```js
 size: text
@@ -143,6 +150,15 @@ size: text
 ```
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+
+**VOX POP \- ENVIRO AND CLIMATE (Middle Harbor)&nbsp;&nbsp;&nbsp;**
+
+```html
+size: text
+caption: Interview with the station manager.
+
+<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation. Lorem ipsum dolor sit amet, consectetur adipiscing elit.
 
