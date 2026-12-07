@@ -78,10 +78,10 @@ Description of the video: Lorem ipsum dolor sit amet, consectetur adipiscing eli
 
 ```html
 embed: pullquote
-cite: Director of Research, Evaluation, and Community Health at Baywell Health Community, Reginauld Jackson 
+cite: person here 
 style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
 
-“We have a lot of invisible population, and people who are just trying to get by day to day. It's very easy for people to turn a blind eye to the issues that people have just learned to deal with and suffer through.”
+"Compelling quote here"
 ```
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam.&nbsp;
