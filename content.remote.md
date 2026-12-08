@@ -11,11 +11,11 @@ caption: COAL TRAIN – animation: Chandlor Henderson – graphic: Mary Mijares
 
 ```
 
-For decades, East Bay communities have faced industrial pollution from congested freeways, railways and maritime activity. Exposure to air pollution has been linked to asthma, respiratory illnesses and cancer.
+For decades, East Bay communities have faced industrial pollution from congested freeways, railways and maritime activity. Exposure to air pollution has been linked to asthma, respiratory illnesses and cancer, according to a 2024  UC Davis study.&nbsp;
 
-Now, a proposed coal export terminal in West Oakland could introduce another source of pollution to the region. The project, involving Oakland Bulk and Oversized Terminal, Insight Terminal Solutions and local developer Phil Tagami, seeks to export up to 20 billion pounds of coal annually.
+Now, a proposed coal export terminal in West Oakland could introduce another source of pollution to the region. The project, seeking to export up to 20 billion pounds of coal annually, is overseen by Oakland Bulk and Oversized Terminal, Insight Terminal Solutions and local developer Phil Tagami.
 
-If built, the West Gateway Project would transport uncovered coal through already environmentally burdened East Bay communities, from Rodeo to Oakland, raising concerns about the region’s air quality and public health.
+If built, the project would transport uncovered coal through already environmentally burdened East Bay communities, from Rodeo to Oakland, raising concerns about the region’s air quality and public health.
 
 ```html
 embed: scrollvideo
@@ -98,10 +98,10 @@ Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the c
 
 **VOX POP \- LEGAL&nbsp;**
 
-The application process of the West Coal Terminal is complicated. 
+The application process of the West Coal Terminal is complicated. Multiple agencies, such as the Bay Area Air District, City of Oakland, and California Department of Transportation, have specific oversight on the coal terminal.&nbsp;
 
 ```html
-size: text
+size: large
 caption: Interview with the station manager.
 
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -109,7 +109,7 @@ caption: Interview with the station manager.
 
 The path of the uncovered coal trains interconnect multiple cities throughout Alameda and Contra Costa counties.&nbsp;
 
-Now as the Bay sees more extreme weather patterns, wildfires, and heat, the addition of pollution from uncovered coal trains adds another layer of environmental and health risks in the area. 
+The project, seeking to export up to 20 billion pounds of coal annually, is overseen by Oakland Bulk and Oversized Terminal, Insight Terminal Solutions and local developer Phil Tagami.
 
 ```html
 embed: pullquote
@@ -128,12 +128,12 @@ source: ostro800.png
 alt: screenshot of health study
 ```
 
-The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. The West Oakland neighborhoods have historically been seen as “[sacrifice zones](https://en.wikipedia.org/wiki/Sacrifice_zone).”
+The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. According to the West Oakland Environmental Indicators Project, these neighborhoods have historically been seen as “[sacrifice zones](https://en.wikipedia.org/wiki/Sacrifice_zone).”
 
 **VOX POP \- HEALTH AND COMMUNITY (KEN)&nbsp;&nbsp;**
 
 ```html
-size: text
+size: large
 caption: Interview with the station manager.
 
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -149,8 +149,6 @@ style: border-top: 2px solid #D3D3D3; border-bottom: 2px solid #D3D3D3; padding:
 "CLIMATE AND ENVIRONMENT QUOTE"
 ```
 
-**VOX POP \- ENVIRO AND CLIMATE (Middle Harbor)&nbsp;&nbsp;&nbsp;**
-
 The shorelines of Alameda and Contra Costa counties are home to tidal marshes, wetlands and recreational parks that provide habitats for migratory birds, fish and other wildlife.
 
 Along Richmond’s shoreline, the tidal marshes and mudflats provide habitat for native species such as the California black rail, red knot and federally endangered California Ridgway’s rail.
@@ -162,7 +160,7 @@ Coal dust released from uncovered trains could settle on marsh vegetation, enter
 **MIDDLE HARBOR VOX POP**
 
 ```html
-size: text
+size: large
 caption: Interview with the station manager.
 
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -182,7 +180,7 @@ size: text
 <div style="min-height:785px" id="datawrapper-vis-a1fZA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1fZA/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1fZA"></script><noscript><img src="https://datawrapper.dwcdn.net/a1fZA/full.png" alt="Departure from Average Temperatures in Celsius" /></noscript></div>
 ```
 
-The recently signed bill AB40 aims to protect Californians from dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities impacts and develop effective mitigation measures before they are granted approval.
+The recently signed bill AB40 aims to get transparent information on the dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities' impacts and develop effective mitigation measures before they are approved.
 
 ```html
 embed: slideshow
@@ -202,23 +200,42 @@ alt: A worker inspects the track
 caption: The first inspection.
 
 ---
+image: yard-2.jpg
+alt: A worker inspects the track
+caption: The first inspection.
+---
+image: yard-2.jpg
+alt: A worker inspects the track
+caption: The first inspection.
+
+---
+image: yard-2.jpg
+alt: A worker inspects the track
+caption: The first inspection.
+
+---
+image: yard-2.jpg
+alt: A worker inspects the track
+caption: The first inspection.
+
+---
+image: yard-2.jpg
+alt: A worker inspects the track
+caption: The first inspection.
+
 ```
 
 Autobiographies Here&nbsp;
 
 ```html
-size: text
-embed: image 
-source: bannerdrop-1.jpg
-alt: Photo of group members
-caption: Photo of group members
+
 ```
 
 * Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at…  
 * Nichelle Wong is a first-year journalism student… Social Media handle  
 * Chandlor Henderson is a first-year journalism student focusing on inequality. [https\://www\.linkedin.com/in/chandlor-henderson/](https://www.linkedin.com/in/chandlor-henderson/)  
 * Qianshan Weng is a first-year journalism student… Social Media handle  
-* Mary Mijares is a first-year journalism student, reporting at the intersection of rights, climate, and corporate accountability. Follow her at… Social Media handle
+* Mary Mijares is a first-year journalism student, reporting at the intersection of rights, climate, and corporate accountability. [https\://www\.linkedin.com/in/marymijares](https://www.linkedin.com/in/marymijares)
 
 &nbsp;
 
