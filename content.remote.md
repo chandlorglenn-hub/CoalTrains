@@ -159,13 +159,6 @@ In West Oakland, the Middle Harbor Basin serves as an ecological reserve for mar
 
 Coal dust released from uncovered trains could settle on marsh vegetation, enter waterways and accumulate in marine sediment, potentially affecting the habitats and food sources these species rely on.
 
-```html
-size: text
-caption: Interview with the station manager.
-
-<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-```
-
 **MIDDLE HARBOR VOX POP**
 
 ```html
@@ -226,6 +219,8 @@ caption: Photo of group members
 * Chandlor Henderson is a first-year journalism student… Social Media handle  
 * Qianshan Weng is a first-year journalism student… Social Media handle  
 * Mary Mijares is a first-year journalism student, reporting at the intersection of rights, climate, and corporate accountability. Follow her at… Social Media handle
+
+&nbsp;
 
 &nbsp;
 
