@@ -43,15 +43,6 @@ Residents express concern over exposure to dust from open-air coal trains and th
 &nbsp;
 
 ```html
-size: text
-caption: Interview with the station manager.
-
-<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-```
-
-&nbsp;
-
-```html
 embed: drawpath
 source: coal-map-FINAL.svg
 alt: Route of train line
@@ -228,6 +219,8 @@ caption: Photo of group members
 * Chandlor Henderson is a first-year journalism student… Social Media handle  
 * Qianshan Weng is a first-year journalism student… Social Media handle  
 * Mary Mijares is a first-year journalism student, reporting at the intersection of rights, climate, and corporate accountability. Follow her at… Social Media handle
+
+&nbsp;
 
 &nbsp;
 
