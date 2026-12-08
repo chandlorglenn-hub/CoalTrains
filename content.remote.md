@@ -84,7 +84,7 @@ position: center
 Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
 
 ```html
-size: text
+size: large
 caption: Vox Pop: Community Opposition 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/IUVjRLxhEYU?si=mVXEzHokvtQCmvlC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
