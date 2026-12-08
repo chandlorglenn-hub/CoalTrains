@@ -32,12 +32,23 @@ For over a decade, Oakland residents have opposed the proposed coal terminal in 
 ---
 at: 50
 
-But in July 2026, President Donald Trump committed $75 million to the West Oakland Terminal (OBOT). Soon after, developers filed for permits to begin construction. 
+In July 2026, President Donald Trump committed $75 million to the West Oakland Terminal (OBOT). In Oct. 2026, developers filed for permits to begin construction. 
 
 ---
 at: 75
 
-Residents express concern over exposure to dust from open-air coal trains and their presence in Black and brown communities. 
+Residents express concern over exposure to dust from open-air coal trains and their presence in Black and brown communities. Below are their stories. 
+```
+
+**VOX POP \- NO COAL IN OAKLAND (BONNIE)&nbsp;&nbsp;**
+
+Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
+
+```html
+size: text
+caption: Interview with the station manager.
+
+<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 &nbsp;
@@ -64,8 +75,8 @@ position: right
 ---
 at: 35
 position: center
-<p style="font-family:'Fjalla One';"><b>Richmond</b></p> <p><i> "Fine particles add to the risk of mortality from cardiovascular and respiratory disease. Because people who live along the railroads tend to be lower income, people of color tend to have higher rates of asthma and heart disease." </i></p>
-<p>Air pollution epidemiologist Dr. Bart Ostro</p>
+<p style="font-family:'Fjalla One';"><b>Richmond</b></p> <p><i> "Fine particles add to the risk of mortality from cardiovascular and respiratory disease." </i></p>
+<p>Air pollution epidemiologist Bart Ostro</p>
 ---
 at: 60
 position: right
@@ -95,25 +106,18 @@ caption: Interview with the station manager.
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
+The application process of the West Coal Terminal is complicated. 
+
 **TIMELINE**
 
 ```html
 <iframe src="https://timeline.knightlab.com/ng/embed/?src=at%3A%2F%2Fdid%3Aplc%3Abtidastezbktttrg2thdcrbq%2Fcom.knightlab.timeline%2Fmx1m3oegfx1o&plc=https%3A%2F%2Fplc.directory&resolver=https%3A%2F%2Fbsky.social" width="65%" height="650" frameborder="0" allowfullscreen></iframe>
 ```
 
-The application process of the West Coal Terminal is complicated. 
+&nbsp;
 
-Before the funding, however, opposition to the terminal had been ongoing for years. Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
+```
 
-Below are the stories of those who’ve been fighting for years against the coal terminal.
-
-**VOX POP \- NO COAL IN OAKLAND (BONNIE)&nbsp;&nbsp;**
-
-```html
-size: text
-caption: Interview with the station manager.
-
-<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 The path of the uncovered coal trains interconnect multiple cities throughout Alameda and Contra Costa counties.&nbsp;
@@ -123,12 +127,12 @@ Now as the Bay sees more extreme weather patterns, wildfires, and heat, the addi
 ```html
 embed: pullquote
 cite: Rodeo resident Daphney Saviotti
-style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
+style: border-top: 2px solid #D3D3D3; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
 
-“I grew up a few blocks from the Rodeo refinery. The smokestacks were simply part of the landscape—ordinary, unquestioned. That normalcy began to crack when my brother and I routinely woke in the middle of the night, gasping for air from asthma attacks. ”
+I grew up a few blocks from the Rodeo refinery. The smokestacks were simply part of the landscape—ordinary, unquestioned. That normalcy began to crack when my brother and I routinely woke in the middle of the night, gasping for air from asthma attacks. 
 ```
 
-VOX POP \- HEALTH AND COMMUNITY (KEN)&nbsp;&nbsp;
+**VOX POP \- HEALTH AND COMMUNITY (KEN)&nbsp;&nbsp;**
 
 ```html
 size: text
@@ -151,7 +155,7 @@ The study also identified racial disparities in projected pollution exposure. Hi
 ```html
 embed: pullquote
 cite: CLIMATE AND ENVIRONMENT 
-style: border-top: 2px solid #fc6603; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
+style: border-top: 2px solid #D3D3D3; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
 
 "CLIMATE AND ENVIRONMENT QUOTE"
 ```
