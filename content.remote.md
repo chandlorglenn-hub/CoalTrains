@@ -119,7 +119,7 @@ The application process of the West Coal Terminal is complicated. Multiple agenc
 ```html
 
 size: large
-caption: Interview with the station manager.
+caption: Vox Pop: State of the coal terminal
 
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
@@ -150,25 +150,15 @@ size: text
 
 ```
 
-The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. According to the West Oakland Environmental Indicators Project, these neighborhoods have historically been seen as “sacrifice zones.”
+The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents.&nbsp;
+
+According to the West Oakland Environmental Indicators Project, these neighborhoods have historically been seen as “sacrifice zones.” These are neighborhoods with disproportionately high levels of pollution and environmental harm.
 
 
 
 ```html
 <iframe width="400" height="225" src="https://www.youtube.com/embed/Ex5bVjZ24GM" title="Interview with Honorable Reverend Ken Chambers, Ph.D" frameborder="0" allowfullscreen></iframe>
 
-
-```
-
-&nbsp;
-
-```html
-
-embed: pullquote
-cite: CLIMATE AND ENVIRONMENT 
-style: border-top: 2px solid #D3D3D3; border-bottom: 2px solid #D3D3D3; padding: 1.5rem 0
-
-"CLIMATE AND ENVIRONMENT QUOTE"
 
 ```
 
@@ -185,11 +175,24 @@ Coal dust released from uncovered trains could settle on marsh vegetation, enter
 ```html
 
 size: large
-caption: Interview with the station manager.
+caption: Vox Pop: Environment and Climate
 
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 
 ```
+
+&nbsp;
+
+```html
+
+embed: pullquote
+cite: Professor and Berkeley resident, Megan Wachspress 
+style: border-top: 2px solid #D3D3D3; border-bottom: 2px solid #D3D3D3; padding: 1.5rem 0
+
+We’ve blown past two degrees already. It is not ecologically sustainable to live with fossil fuels in the way we have been living with fossil fuels. We have to do something different. 
+```
+
+&nbsp;
 
 Coal is also a major contributor to global climate change. Burning coal releases large amounts of carbon dioxide into the atmosphere, trapping heat and driving up global temperatures.
 
@@ -211,38 +214,44 @@ caption: The morning after, in pictures.
 
 ---
 image: bannerdrop-1.jpg
-alt: The empty yard at dawn
-caption: Where the car had been parked.
-credit: Photo by Jane Doe
+alt: Overpass with No Coal in Oakland banner drop and activists
+caption: No Coal in Oakland Banner Drop on Gilman St. overlooking Interstate 580, Nov. 11, 2026, in Berkeley, Calif. 
+credit: Photo by Qianshan Weng
 
 ---
-image: yard-2.jpg
-alt: A worker inspects the track
-caption: The first inspection.
+image: bannerdrop-6.jpg 
+alt: Becca Todd, organizer of No Coal in Oakland at banner drop
+caption: Becca Todd, organizer of No Coal in Oakland Banner Drop, Nov. 11, 2026, in Berkeley, Calif. 
+credit: Photo by Qianshan Weng 
 
 ---
-image: yard-2.jpg
-alt: A worker inspects the track
-caption: The first inspection.
+image: point-molate.jpg
+alt: San Francisco Bay at Point Molate park, Dec. 2026, in Richmond, Calif. 
+caption: View of San Francisco Bay at Point Molate park, behind the Chevron Refinery, Dec. 2026, in Richmond, Calif.
+credit: Photo by Chandlor Henderson 
 ---
-image: yard-2.jpg
-alt: A worker inspects the track
-caption: The first inspection.
+image: pinole.jpg 
+alt: Photo of a dog 
+caption: Beagle at Point Pinole Shores Park, Nov. 2026, in Pinole, Calif. 
+credit: Photo by Chandlor Henderson
 
 ---
-image: yard-2.jpg
-alt: A worker inspects the track
-caption: The first inspection.
+image: DSC01588.jpg
+alt: View of former Phillips 66 refinery in Rodeo 
+caption: Former Phillips 66 Refinery overlooking train tracks from Lone Tree Point, Dec. 2026, in Rodeo, Calif. 
+credit: Photo by Qianshan Weng 
 
 ---
-image: yard-2.jpg
-alt: A worker inspects the track
-caption: The first inspection.
+image: DSC01561.jpg
+alt: Middle shoreline harbor park waterfront with seal sculpture on sand 
+caption: Seal sculpture on sand at Middle Shoreline Harbor Park, Nov. 2026, in Oakland, Calif. 
+credit: Photo by Qianshan Weng 
 
 ---
-image: yard-2.jpg
-alt: A worker inspects the track
-caption: The first inspection.
+image: DSC01579.jpg 
+alt: Cargo ship at the Port of Oakland
+caption: Cargo ship at the Port of Oakland, Nov. 2026, in Oakland Calif. 
+credit: Photo by Qianshan Weng 
 
 ```
 
@@ -262,10 +271,10 @@ Autobiographies Here&nbsp;
 
 ```
 
-* Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area.&nbsp;  
-* Nichelle Wong is a first-year journalism student… Social Media handle  
+* Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at @emily\_tenorio\_molina  
+* Nichelle Wong is a first-year multimedia journalism student and creative writer who is passionate about experimental storytelling. Follow her at @nichelle\_writes  
 * Chandlor Henderson is a first-year journalism student focusing on inequality. [https\://www\.linkedin.com/in/chandlor-henderson/](https://www.linkedin.com/in/chandlor-henderson/)  
-* Qianshan Weng is a first-year journalism student… Social Media handle  
+* Qianshan Weng is a first-year journalism student who shoots photos and videos. His first name is pronounced like “chien-shan.”  
 * Mary Mijares is a first-year journalism student, reporting at the intersection of rights, climate, and corporate accountability. [https\://www\.linkedin.com/in/marymijares](https://www.linkedin.com/in/marymijares)
 
 &nbsp;
