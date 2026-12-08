@@ -75,7 +75,7 @@ at: 85
 position: center
 
 <p style="font-family:'Fjalla One';"><b>Oakland</b></p>
-<p><i>“West Oakland has historically gotten the short end of the stick in a lot of different ways. People have tried to just use the neighborhood for their own purposes.”</i></p> 
+<p><i>“West Oakland has historically gotten the short end of the stick. People have tried to just use the neighborhood for their own purposes.”</i></p> 
 <p>Oakland resident Elijah Dove</p> 
 ```
 
@@ -88,9 +88,9 @@ caption: Vox Pop: Community Opposition
 <iframe width="560" height="315" src="https://www.youtube.com/embed/IUVjRLxhEYU?si=mVXEzHokvtQCmvlC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland. Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal, following Trump’s \$75 million commitment.&nbsp;
+Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.&nbsp;
 
-**TIMELINE**
+Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal, following Trump’s \$75 million commitment.&nbsp;
 
 ```html
 <iframe src="https://timeline.knightlab.com/ng/embed/?src=at%3A%2F%2Fdid%3Aplc%3Abtidastezbktttrg2thdcrbq%2Fcom.knightlab.timeline%2Fmx1m3oegfx1o&plc=https%3A%2F%2Fplc.directory&resolver=https%3A%2F%2Fbsky.social" width="65%" height="650" frameborder="0" allowfullscreen></iframe>
