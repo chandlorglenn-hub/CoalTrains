@@ -11,6 +11,8 @@ caption: COAL TRAIN – animation: Chandlor Henderson – graphic: Mary Mijares
 
 ```
 
+&nbsp;
+
 For decades, East Bay communities have faced industrial pollution from congested freeways, railways and maritime activity. Exposure to air pollution has been linked to asthma, respiratory illnesses and cancer, according to a 2024  UC Davis study.&nbsp;
 
 Now, a proposed coal export terminal in West Oakland could introduce another source of pollution to the region. The project, seeking to export up to 20 billion pounds of coal annually, is overseen by Oakland Bulk and Oversized Terminal, Insight Terminal Solutions and local developer Phil Tagami.
@@ -135,10 +137,10 @@ A 2024 UC Davis study estimated that up to 10 uncovered coal trains per week cou
 
 ```html
 
-size: text
 embed: image
 source: ostro800.png
 alt: screenshot of health study
+size: text
 
 ```
 
@@ -149,13 +151,17 @@ The study also identified racial disparities in projected pollution exposure. Hi
 ```html
 caption: Interview with Honerable Reverand Ken Chambers, Ph.D
 
+
 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:100%;">
   <iframe src="https://www.youtube.com/embed/Ex5bVjZ24GM"
           style="position:absolute; top:0; left:0; width:100%; height:100%;"
-          title="YouTube video" frameborder="0"
+          title="Interview with Honorable Reverend Ken Chambers, Ph.D"
+          frameborder="0"
           allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
           allowfullscreen></iframe>
 </div>
+<p style="font-size:0.95rem; color:#6b6b6b;">Interview with Honorable Reverend Ken Chambers, Ph.D</p>
+
 
 ```
 
@@ -261,7 +267,7 @@ Autobiographies Here&nbsp;
 
 ```
 
-* Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at…  
+* Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area.&nbsp;  
 * Nichelle Wong is a first-year journalism student… Social Media handle  
 * Chandlor Henderson is a first-year journalism student focusing on inequality. [https\://www\.linkedin.com/in/chandlor-henderson/](https://www.linkedin.com/in/chandlor-henderson/)  
 * Qianshan Weng is a first-year journalism student… Social Media handle  
