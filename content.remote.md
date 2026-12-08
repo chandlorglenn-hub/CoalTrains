@@ -37,12 +37,10 @@ In July 2026, President Donald Trump committed $75 million to the West Oakland T
 ---
 at: 75
 
-Residents express concern over exposure to dust from open-air coal trains and their presence in Black and brown communities. Below are their stories. 
+Residents express concern over exposure to dust from open-air coal trains and their presence in Black and brown communities.  
 ```
 
-**VOX POP \- NO COAL IN OAKLAND (BONNIE)&nbsp;&nbsp;**
-
-Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
+&nbsp;
 
 ```html
 size: text
@@ -93,9 +91,19 @@ position: center
 <p>Oakland resident Elijah Dove</p> 
 ```
 
-Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.&nbsp;
+**VOX POP \- NO COAL IN OAKLAND (BONNIE)&nbsp;&nbsp;**
 
-Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal.&nbsp;
+Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
+
+```html
+size: text
+caption: Interview with the station manager.
+
+<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+```
+
+Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland. Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal.&nbsp;
 
 **VOX POP \- LEGAL (MEGAN)**
 
@@ -114,12 +122,6 @@ The application process of the West Coal Terminal is complicated.
 <iframe src="https://timeline.knightlab.com/ng/embed/?src=at%3A%2F%2Fdid%3Aplc%3Abtidastezbktttrg2thdcrbq%2Fcom.knightlab.timeline%2Fmx1m3oegfx1o&plc=https%3A%2F%2Fplc.directory&resolver=https%3A%2F%2Fbsky.social" width="65%" height="650" frameborder="0" allowfullscreen></iframe>
 ```
 
-&nbsp;
-
-```
-
-```
-
 The path of the uncovered coal trains interconnect multiple cities throughout Alameda and Contra Costa counties.&nbsp;
 
 Now as the Bay sees more extreme weather patterns, wildfires, and heat, the addition of pollution from uncovered coal trains adds another layer of environmental and health risks in the area. 
@@ -127,21 +129,12 @@ Now as the Bay sees more extreme weather patterns, wildfires, and heat, the addi
 ```html
 embed: pullquote
 cite: Rodeo resident Daphney Saviotti
-style: border-top: 2px solid #D3D3D3; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
+style: border-top: 2px solid #D3D3D3; border-bottom: 2px solid #D3D3D3; padding: 1.5rem 0
 
 I grew up a few blocks from the Rodeo refinery. The smokestacks were simply part of the landscape—ordinary, unquestioned. That normalcy began to crack when my brother and I routinely woke in the middle of the night, gasping for air from asthma attacks. 
 ```
 
-**VOX POP \- HEALTH AND COMMUNITY (KEN)&nbsp;&nbsp;**
-
-```html
-size: text
-caption: Interview with the station manager.
-
-<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-```
-
-A 2024 UC Davis study estimated that up to 10 uncovered coal trains per week could travel through the East Bay. These trains would **release fine particulate matter, known as PM2.5, potentially exposing nearby communities** to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
+A 2024 UC Davis study estimated that up to 10 uncovered coal trains per week could travel through the East Bay. These trains would release fine particulate matter, known as PM2.5, potentially exposing nearby communities to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
 
 ```html
 size: text
@@ -152,10 +145,21 @@ alt: screenshot of health study
 
 The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. The West Oakland neighborhoods have historically been seen as “[sacrifice zones](https://en.wikipedia.org/wiki/Sacrifice_zone).”
 
+**VOX POP \- HEALTH AND COMMUNITY (KEN)&nbsp;&nbsp;**
+
+```html
+size: text
+caption: Interview with the station manager.
+
+<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+&nbsp;
+
 ```html
 embed: pullquote
 cite: CLIMATE AND ENVIRONMENT 
-style: border-top: 2px solid #D3D3D3; border-bottom: 2px solid #fc6603; padding: 1.5rem 0
+style: border-top: 2px solid #D3D3D3; border-bottom: 2px solid #D3D3D3; padding: 1.5rem 0
 
 "CLIMATE AND ENVIRONMENT QUOTE"
 ```
@@ -224,6 +228,10 @@ caption: Photo of group members
 * Chandlor Henderson is a first-year journalism student… Social Media handle  
 * Qianshan Weng is a first-year journalism student… Social Media handle  
 * Mary Mijares is a first-year journalism student, reporting at the intersection of rights, climate, and corporate accountability. Follow her at… Social Media handle
+
+&nbsp;
+
+&nbsp;
 
 &nbsp;
 
