@@ -4,10 +4,9 @@
 
 
 embed: video
-size: text
-source: coal_train_v2_smoke_city.mp4
+source: coal_train.mp4
 size: full
-caption: COAL TRAIN 
+caption: COAL TRAIN
 animation by Chandlor Henderson
 graphic by Mary Mijares
 
@@ -82,17 +81,13 @@ position: center
 <p>Oakland resident Elijah Dove</p> 
 ```
 
-**VOX POP \- NO COAL IN OAKLAND (BONNIE)&nbsp;&nbsp;**
-
 Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
-
-**VOX POP \- ORGANIZING**
 
 ```html
 size: text
-caption: Interview with the station manager.
+caption: Vox Pop: Community Opposition 
 
-<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/IUVjRLxhEYU?si=mVXEzHokvtQCmvlC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
 Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland. Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal, following Trump’s \$75 million commitment.&nbsp;
