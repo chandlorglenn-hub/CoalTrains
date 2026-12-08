@@ -6,9 +6,7 @@
 embed: video
 source: coal_train.mp4
 size: full
-caption: COAL TRAIN
-animation by Chandlor Henderson
-graphic by Mary Mijares
+caption: COAL TRAIN animation: Chandlor Henderson graphic: Mary Mijares
 
 
 ```
