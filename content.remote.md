@@ -115,7 +115,7 @@ The application process of the West Coal Terminal is complicated. Multiple agenc
 ```html
 
 
-<iframe width="400" height="225" src="https://www.youtube.com/watch?v=gikbfhiSOus" title="YouTube video" frameborder="0" allowfullscreen></iframe>
+<iframe width="400" height="225" src="https://www.youtube.com/embed/gikbfhiSOus" title="YouTube video" frameborder="0" allowfullscreen></iframe>
 
 <p style="font-size:0.95rem; color:#6b6b6b;">Replace this with your caption</p>
 
