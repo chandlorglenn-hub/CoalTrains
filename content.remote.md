@@ -87,13 +87,7 @@ position: center
 <p>Oakland resident Elijah Dove</p> 
 ```
 
-&nbsp;
-
-&nbsp;
-
 Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
-
-&nbsp;
 
 ```html
 
