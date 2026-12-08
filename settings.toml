@@ -3,7 +3,7 @@
 # set this, it will default to the content.md file on Github. The Doc must
 # be public "Anyone with the link". To rebuild site, Actions > "Run workflow"
 content_url = "https://docs.google.com/document/d/1GPWFGKaeSK8gqoO6vw7wVLaOIoX8zv42/edit?usp=sharing&ouid=113980566059518558627&rtpof=true&sd=true"
-title = "Will Coal Trains Come to the Bay Area?"
+title = "(Un)covered: Coal trains coming to the Bay Area?"
 tagline = "placeholder here"
 byline = "Team leader Mary Mijares, Nichelle Wong, Qianshan Weng, Emily Teronio Molina, & Chandlor Henderson"
 date = "December 8, 2026"
