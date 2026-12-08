@@ -59,13 +59,13 @@ length: 5
 at: 10
 position: right
 
-<p style="font-family:'Fjalla One';"><b>Rodeo</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
+<p style="font-family:'Fjalla One';"><b>Rodeo</b></p> <p><i>"Our communities are not disposable, and should never be treated as dumping grounds for corporate profit."</i></p>
 <p>Berkeley resident Daphney Saviotti</p>
 ---
 at: 35
 position: center
-<p style="font-family:'Fjalla One';"><b>Richmond</b></p> <p><i>“If we're supposedly making the world a better place and a cleaner place, then why go backwards?”</i></p>
-<p>Dr. Bart Ostro</p>
+<p style="font-family:'Fjalla One';"><b>Richmond</b></p> <p><i> "Fine particles add to the risk of mortality from cardiovascular and respiratory disease. Because people who live along the railroads tend to be lower income, people of color tend to have higher rates of asthma and heart disease." </i></p>
+<p>Air pollution epidemiologist Dr. Bart Ostro</p>
 ---
 at: 60
 position: right
@@ -82,7 +82,7 @@ position: center
 <p>Oakland resident Elijah Dove</p> 
 ```
 
-Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway Project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.&nbsp;
+Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.&nbsp;
 
 Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal.&nbsp;
 
@@ -183,7 +183,7 @@ size: text
 <div style="min-height:785px" id="datawrapper-vis-a1fZA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1fZA/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1fZA"></script><noscript><img src="https://datawrapper.dwcdn.net/a1fZA/full.png" alt="Departure from Average Temperatures in Celsius" /></noscript></div>
 ```
 
-The recently signed bill AB40 protects Californians from dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities impacts and develop effective mitigation measures before they are granted approval.
+The recently signed bill AB40 aims to protect Californians from dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities impacts and develop effective mitigation measures before they are granted approval.
 
 ```html
 embed: slideshow
@@ -215,15 +215,11 @@ alt: Photo of group members
 caption: Photo of group members
 ```
 
-Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at…
-
-Nichelle Wong is a first-year journalism student… Social Media handle
-
-Chandlor Henderson is a first-year journalism student… Social Media handle
-
-Qianshan Weng is a first-year journalism student… Social Media handle
-
-Mary Mijares is a first-year journalism student, reporting at the intersection of rights, climate, and corporate accountability. Follow her at… Social Media handle
+* Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at…  
+* Nichelle Wong is a first-year journalism student… Social Media handle  
+* Chandlor Henderson is a first-year journalism student… Social Media handle  
+* Qianshan Weng is a first-year journalism student… Social Media handle  
+* Mary Mijares is a first-year journalism student, reporting at the intersection of rights, climate, and corporate accountability. Follow her at… Social Media handle
 
 &nbsp;
 
