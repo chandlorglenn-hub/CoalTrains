@@ -151,7 +151,7 @@ The study also identified racial disparities in projected pollution exposure. Hi
 
 According to the West Oakland Environmental Indicators Project, these neighborhoods have historically been seen as “sacrifice zones.” These are neighborhoods with disproportionately high levels of pollution and environmental harm.
 
-`caption: Vox Pop: Health and Community`
+
 
 ```html
 
@@ -255,13 +255,7 @@ credit: Photo by Qianshan Weng
 
 &nbsp;
 
-Autobiographies Here&nbsp;
-
-```html
-
-```
-
-&nbsp;
+**Autobiographies**
 
 * Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at @emily\_tenorio\_molina  
 * Nichelle Wong is a first-year multimedia journalism student and creative writer who is passionate about experimental storytelling. Follow her at @nichelle\_writes  
