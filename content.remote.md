@@ -96,7 +96,7 @@ Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the c
 <iframe src="https://timeline.knightlab.com/ng/embed/?src=at%3A%2F%2Fdid%3Aplc%3Abtidastezbktttrg2thdcrbq%2Fcom.knightlab.timeline%2Fmx1m3oegfx1o&plc=https%3A%2F%2Fplc.directory&resolver=https%3A%2F%2Fbsky.social" width="65%" height="650" frameborder="0" allowfullscreen></iframe>
 ```
 
-**VOX POP \- LEGAL **
+&nbsp;
 
 The application process of the West Coal Terminal is complicated. Multiple agencies, such as the Bay Area Air District, City of Oakland, and California Department of Transportation, have specific oversight on the coal terminal.&nbsp;
 
@@ -128,10 +128,11 @@ source: ostro800.png
 alt: screenshot of health study
 ```
 
-The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. According to the West Oakland Environmental Indicators Project, these neighborhoods have historically been seen as “[sacrifice zones](https://en.wikipedia.org/wiki/Sacrifice_zone).”
+The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. According to the West Oakland Environmental Indicators Project, these neighborhoods have historically been seen as “sacrifice zones.”
+
+
 
 ```html
-
 caption: Interview with Honerable Reverand Ken Chambers, Ph.D
 
 <div style="position:relative; padding-bottom:56.25%; height:0; overflow:hidden; max-width:100%;">
@@ -178,7 +179,7 @@ size: text
 <div style="min-height:785px" id="datawrapper-vis-a1fZA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1fZA/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1fZA"></script><noscript><img src="https://datawrapper.dwcdn.net/a1fZA/full.png" alt="Departure from Average Temperatures in Celsius" /></noscript></div>
 ```
 
-The recently signed bill AB40 aims to get transparent information on the dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities' impacts and develop effective mitigation measures before they are approved.
+&nbsp;
 
 ```html
 embed: slideshow
@@ -222,6 +223,10 @@ alt: A worker inspects the track
 caption: The first inspection.
 
 ```
+
+The recently signed bill AB40 aims to get transparent information on the dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities' impacts and develop effective mitigation measures before they are approved.
+
+&nbsp;
 
 Autobiographies Here&nbsp;
 
