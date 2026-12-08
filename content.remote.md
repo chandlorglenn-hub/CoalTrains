@@ -43,6 +43,8 @@ Residents express concern over exposure to dust from open-air coal trains and th
 
 &nbsp;
 
+&nbsp;
+
 ```html
 embed: drawpath
 source: coal-map-FINAL.svg
@@ -83,7 +85,13 @@ position: center
 <p>Oakland resident Elijah Dove</p> 
 ```
 
+&nbsp;
+
+&nbsp;
+
 Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
+
+&nbsp;
 
 ```html
 
