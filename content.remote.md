@@ -114,10 +114,11 @@ The application process of the West Coal Terminal is complicated. Multiple agenc
 
 ```html
 
-size: large
-caption: Vox Pop: State of the coal terminal
 
-<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="400" height="225" src="https://www.youtube.com/embed/S4tIhxvMgRM" title="YouTube video" frameborder="0" allowfullscreen></iframe>
+
+<p style="font-size:0.95rem; color:#6b6b6b;">Replace this with your caption</p>
+
 
 ```
 
@@ -175,7 +176,7 @@ Coal dust released from uncovered trains could settle on marsh vegetation, enter
 <iframe width="400" height="225" src="https://www.youtube.com/embed/S4tIhxvMgRM" title="YouTube video" frameborder="0" allowfullscreen></iframe>
 
 
-<p style="font-size:0.95rem; color:#6b6b6b;">Your caption here</p>
+<p style="font-size:0.95rem; color:#6b6b6b;">Vox Pop: Environment and Climate</p>
 
 
 ```
@@ -262,8 +263,7 @@ Autobiographies Here&nbsp;
 
 &nbsp;
 
-Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at @emily\_tenorio\_molina
-
+* Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at @emily\_tenorio\_molina  
 * Nichelle Wong is a first-year multimedia journalism student and creative writer who is passionate about experimental storytelling. Follow her at @nichelle\_writes  
 * Chandlor Henderson is a first-year journalism student focusing on inequality. [https\://www\.linkedin.com/in/chandlor-henderson/](https://www.linkedin.com/in/chandlor-henderson/)  
 * Qianshan Weng is a first-year journalism student who shoots photos and videos. His first name is pronounced like “chien-shan.”  
