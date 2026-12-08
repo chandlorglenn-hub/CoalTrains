@@ -53,7 +53,7 @@ text_shadow = true
 # Widest the title block may grow. "75vw" is three quarters of the screen.
 max_width = "75vw"
 # "100vh" fills the whole screen. Try "80vh" for a shorter opener.
-height = "100vh"
+height = "40vh"
 scroll_indicator = true
 # Leave empty to match the title color.
 scroll_indicator_color = ""
