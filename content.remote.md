@@ -83,7 +83,7 @@ Since 2015, advocates and residents along the East Bay have organized to deter t
 
 ```html
 size: large
-caption: Vox Pop: Community Opposition 
+caption: Vox Pop: Community Organizing 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/IUVjRLxhEYU?si=mVXEzHokvtQCmvlC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
@@ -96,7 +96,7 @@ Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the c
 <iframe src="https://timeline.knightlab.com/ng/embed/?src=at%3A%2F%2Fdid%3Aplc%3Abtidastezbktttrg2thdcrbq%2Fcom.knightlab.timeline%2Fmx1m3oegfx1o&plc=https%3A%2F%2Fplc.directory&resolver=https%3A%2F%2Fbsky.social" width="65%" height="650" frameborder="0" allowfullscreen></iframe>
 ```
 
-**VOX POP \- LEGAL&nbsp;**
+**VOX POP \- LEGAL **
 
 The application process of the West Coal Terminal is complicated. Multiple agencies, such as the Bay Area Air District, City of Oakland, and California Department of Transportation, have specific oversight on the coal terminal.&nbsp;
 
@@ -130,7 +130,7 @@ alt: screenshot of health study
 
 The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. According to the West Oakland Environmental Indicators Project, these neighborhoods have historically been seen as “[sacrifice zones](https://en.wikipedia.org/wiki/Sacrifice_zone).”
 
-**VOX POP \- HEALTH AND COMMUNITY (KEN)&nbsp;&nbsp;**
+**VOX POP \- HEALTH AND COMMUNITY (KEN)  **
 
 ```html
 size: large
@@ -166,14 +166,7 @@ caption: Interview with the station manager.
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-\#\#Text Here on Climate\#\#&nbsp;
-
-```js
-size: text
-<div style="min-height:350px" id="datawrapper-vis-zG99V"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/zG99V/embed.js" charset="utf-8" data-target="#datawrapper-vis-zG99V"></script><noscript><img src="https://datawrapper.dwcdn.net/zG99V/full.png" alt="What does California use for its electricity? (Area Chart)" /></noscript></div>
-```
-
-\#\#Text Here on Climate\#\#&nbsp;
+Coal is also a major contributor to global climate change. Burning coal releases large amounts of carbon dioxide into the atmosphere, trapping heat and driving up global temperatures.
 
 ```js
 size: text
@@ -231,11 +224,19 @@ Autobiographies Here&nbsp;
 
 ```
 
+Autobiographies Here&nbsp;
+
+```html
+
+```
+
 * Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at…  
 * Nichelle Wong is a first-year journalism student… Social Media handle  
 * Chandlor Henderson is a first-year journalism student focusing on inequality. [https\://www\.linkedin.com/in/chandlor-henderson/](https://www.linkedin.com/in/chandlor-henderson/)  
 * Qianshan Weng is a first-year journalism student… Social Media handle  
 * Mary Mijares is a first-year journalism student, reporting at the intersection of rights, climate, and corporate accountability. [https\://www\.linkedin.com/in/marymijares](https://www.linkedin.com/in/marymijares)
+
+&nbsp;
 
 &nbsp;
 
