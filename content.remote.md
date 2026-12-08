@@ -216,7 +216,7 @@ caption: Photo of group members
 
 * Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at…  
 * Nichelle Wong is a first-year journalism student… Social Media handle  
-* Chandlor Henderson is a first-year journalism student… Social Media handle  
+* Chandlor Henderson is a first-year journalism student focusing on inequality. [https\://www\.linkedin.com/in/chandlor-henderson/](https://www.linkedin.com/in/chandlor-henderson/)  
 * Qianshan Weng is a first-year journalism student… Social Media handle  
 * Mary Mijares is a first-year journalism student, reporting at the intersection of rights, climate, and corporate accountability. Follow her at… Social Media handle
 
