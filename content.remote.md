@@ -101,7 +101,7 @@ caption: Interview with the station manager.
 <iframe src="https://timeline.knightlab.com/ng/embed/?src=at%3A%2F%2Fdid%3Aplc%3Abtidastezbktttrg2thdcrbq%2Fcom.knightlab.timeline%2Fmx1m3oegfx1o&plc=https%3A%2F%2Fplc.directory&resolver=https%3A%2F%2Fbsky.social" width="65%" height="650" frameborder="0" allowfullscreen></iframe>
 ```
 
-The application process of the West Coal Terminal is complicated.&nbsp;
+The application process of the West Coal Terminal is complicated. 
 
 Before the funding, however, opposition to the terminal had been ongoing for years. Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
 
@@ -118,7 +118,7 @@ caption: Interview with the station manager.
 
 The path of the uncovered coal trains interconnect multiple cities throughout Alameda and Contra Costa counties.&nbsp;
 
-Now as the Bay sees more extreme weather patterns, wildfires, and heat, the addition of pollution from uncovered coal trains adds another layer of environmental and health risks in the area.&nbsp;
+Now as the Bay sees more extreme weather patterns, wildfires, and heat, the addition of pollution from uncovered coal trains adds another layer of environmental and health risks in the area. 
 
 ```html
 embed: pullquote
@@ -137,7 +137,7 @@ caption: Interview with the station manager.
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-A 2024 UC Davis study estimated that up to 10 uncovered coal trains per week could travel through the East Bay. These trains would release fine particulate matter, known as PM2.5, potentially exposing nearby communities to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
+A 2024 UC Davis study estimated that up to 10 uncovered coal trains per week could travel through the East Bay. These trains would **release fine particulate matter, known as PM2.5, potentially exposing nearby communities** to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
 
 ```html
 size: text
@@ -228,3 +228,4 @@ Mary Mijares is a first-year journalism student, reporting at the intersection o
 &nbsp;
 
 &nbsp;
+
