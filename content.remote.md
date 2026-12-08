@@ -44,12 +44,11 @@ Residents express concern over exposure to dust from open-air coal trains and th
 &nbsp;
 
 ```html
-
 embed: drawpath
 source: coal-map-FINAL.svg
 alt: Route of train line
 dot: true
-caption: caption here
+caption: 
 
 ---
 embed: scrollvideo
@@ -82,7 +81,6 @@ position: center
 <p style="font-family:'Fjalla One';"><b>Oakland</b></p>
 <p><i>“West Oakland has historically gotten the short end of the stick. People have tried to just use the neighborhood for their own purposes.”</i></p> 
 <p>Oakland resident Elijah Dove</p> 
-
 ```
 
 Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
