@@ -18,6 +18,7 @@ Now, a proposed coal export terminal in West Oakland could introduce another sou
 If built, the project would transport uncovered coal through already environmentally burdened East Bay communities, from Rodeo to Oakland, raising concerns about the region’s air quality and public health.
 
 ```html
+
 embed: scrollvideo
 source: coalstepper_optimized.mp4 
 poster: 
@@ -34,12 +35,14 @@ In July 2026, President Donald Trump committed $75 million to the West Oakland T
 ---
 at: 75
 
-Residents express concern over exposure to dust from open-air coal trains and their presence in Black and brown communities.  
+Residents express concern over exposure to dust from open-air coal trains and their presence in Black and brown communities. 
+ 
 ```
 
 &nbsp;
 
 ```html
+
 embed: drawpath
 source: coal-map-FINAL.svg
 alt: Route of train line
@@ -77,15 +80,18 @@ position: center
 <p style="font-family:'Fjalla One';"><b>Oakland</b></p>
 <p><i>“West Oakland has historically gotten the short end of the stick. People have tried to just use the neighborhood for their own purposes.”</i></p> 
 <p>Oakland resident Elijah Dove</p> 
+
 ```
 
 Since 2015, advocates and residents along the East Bay have organized to deter the development of the coal terminal.&nbsp;
 
 ```html
+
 size: large
 caption: Vox Pop: Community Organizing 
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/IUVjRLxhEYU?si=mVXEzHokvtQCmvlC" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ```
 
 Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in September 2026, which requires the West Gateway project to undergo an environmental impact review to examine the environmental and health risks of storing and shipping up to 20 billion pounds of coal annually through West Oakland.&nbsp;
@@ -93,7 +99,9 @@ Scrutiny against the coal terminal led to Governor Gavin Newsom signing AB40 in 
 Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the coal terminal, following Trump’s \$75 million commitment.&nbsp;
 
 ```html
+
 <iframe src="https://timeline.knightlab.com/ng/embed/?src=at%3A%2F%2Fdid%3Aplc%3Abtidastezbktttrg2thdcrbq%2Fcom.knightlab.timeline%2Fmx1m3oegfx1o&plc=https%3A%2F%2Fplc.directory&resolver=https%3A%2F%2Fbsky.social" width="65%" height="650" frameborder="0" allowfullscreen></iframe>
+
 ```
 
 &nbsp;
@@ -101,10 +109,12 @@ Currently, Richmond, Berkeley, and Albany have passed resolutions opposing the c
 The application process of the West Coal Terminal is complicated. Multiple agencies, such as the Bay Area Air District, City of Oakland, and California Department of Transportation, have specific oversight on the coal terminal.&nbsp;
 
 ```html
+
 size: large
 caption: Interview with the station manager.
 
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ```
 
 The path of the uncovered coal trains interconnect multiple cities throughout Alameda and Contra Costa counties.&nbsp;
@@ -112,20 +122,24 @@ The path of the uncovered coal trains interconnect multiple cities throughout Al
 The project, seeking to export up to 20 billion pounds of coal annually, is overseen by Oakland Bulk and Oversized Terminal, Insight Terminal Solutions and local developer Phil Tagami.
 
 ```html
+
 embed: pullquote
 cite: Rodeo resident Daphney Saviotti
 style: border-top: 2px solid #D3D3D3; border-bottom: 2px solid #D3D3D3; padding: 1.5rem 0
 
 I grew up a few blocks from the Rodeo refinery. The smokestacks were simply part of the landscape—ordinary, unquestioned. That normalcy began to crack when my brother and I routinely woke in the middle of the night, gasping for air from asthma attacks. 
+
 ```
 
 A 2024 UC Davis study estimated that up to 10 uncovered coal trains per week could travel through the East Bay. These trains would release fine particulate matter, known as PM2.5, potentially exposing nearby communities to prolonged air pollution. These tiny particles can penetrate deep into the lungs and enter the bloodstream, posing serious health risks.
 
 ```html
+
 size: text
 embed: image
 source: ostro800.png
 alt: screenshot of health study
+
 ```
 
 The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. According to the West Oakland Environmental Indicators Project, these neighborhoods have historically been seen as “sacrifice zones.”
@@ -148,11 +162,13 @@ caption: Interview with Honerable Reverand Ken Chambers, Ph.D
 &nbsp;
 
 ```html
+
 embed: pullquote
 cite: CLIMATE AND ENVIRONMENT 
 style: border-top: 2px solid #D3D3D3; border-bottom: 2px solid #D3D3D3; padding: 1.5rem 0
 
 "CLIMATE AND ENVIRONMENT QUOTE"
+
 ```
 
 The shorelines of Alameda and Contra Costa counties are home to tidal marshes, wetlands and recreational parks that provide habitats for migratory birds, fish and other wildlife.
@@ -166,22 +182,27 @@ Coal dust released from uncovered trains could settle on marsh vegetation, enter
 **MIDDLE HARBOR VOX POP**
 
 ```html
+
 size: large
 caption: Interview with the station manager.
 
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
 ```
 
 Coal is also a major contributor to global climate change. Burning coal releases large amounts of carbon dioxide into the atmosphere, trapping heat and driving up global temperatures.
 
 ```js
+
 size: text
 <div style="min-height:785px" id="datawrapper-vis-a1fZA"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/a1fZA/embed.js" charset="utf-8" data-target="#datawrapper-vis-a1fZA"></script><noscript><img src="https://datawrapper.dwcdn.net/a1fZA/full.png" alt="Departure from Average Temperatures in Celsius" /></noscript></div>
+
 ```
 
 &nbsp;
 
 ```html
+
 embed: slideshow
 size: full
 aspect: 3x2
