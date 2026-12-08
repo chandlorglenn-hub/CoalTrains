@@ -203,15 +203,13 @@ size: text
 
 ```
 
-&nbsp;
+The recently signed bill AB40 aims to get transparent information on the dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities' impacts and develop effective mitigation measures before they are approved.
 
 ```html
 
 embed: slideshow
 size: full
 aspect: 3x2
-caption: The morning after, in pictures.
-
 ---
 image: bannerdrop-1.jpg
 alt: Overpass with No Coal in Oakland banner drop and activists
@@ -254,8 +252,6 @@ caption: Cargo ship at the Port of Oakland, Nov. 2026, in Oakland Calif.
 credit: Photo by Qianshan Weng 
 
 ```
-
-The recently signed bill AB40 aims to get transparent information on the dusty, toxic coal pollution. Developers will now have to fully disclose the coal facilities' impacts and develop effective mitigation measures before they are approved.
 
 &nbsp;
 
