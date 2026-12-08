@@ -130,8 +130,6 @@ alt: screenshot of health study
 
 The study also identified racial disparities in projected pollution exposure. Hispanic and Black residents were estimated to experience 41% and 29% higher levels of PM2.5 exposure, respectively, compared with white residents. According to the West Oakland Environmental Indicators Project, these neighborhoods have historically been seen as “[sacrifice zones](https://en.wikipedia.org/wiki/Sacrifice_zone).”
 
-**VOX POP \- HEALTH AND COMMUNITY (KEN)  **
-
 ```html
 size: large
 caption: Interview with Honerable Reverand Ken Chambers, Ph.D
