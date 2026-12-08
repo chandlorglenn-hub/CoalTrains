@@ -117,7 +117,7 @@ The application process of the West Coal Terminal is complicated. Multiple agenc
 
 <iframe width="400" height="225" src="https://www.youtube.com/embed/gikbfhiSOus" title="YouTube video" frameborder="0" allowfullscreen></iframe>
 
-<p style="font-size:0.95rem; color:#6b6b6b;">Replace this with your caption</p>
+<p style="font-size:0.95rem; color:#6b6b6b;">Vox Pop: Environment and Cimate</p>
 
 
 ```
@@ -257,7 +257,7 @@ credit: Photo by Qianshan Weng
 
 **Autobiographies**
 
-* Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at @emily\_tenorio\_molina  
+* Emily Tenorio Molina is a second-year journalism studcapent, building a platform for bilingual reporting in the Bay Area. Follow her at @emily\_tenorio\_molina  
 * Nichelle Wong is a first-year multimedia journalism student and creative writer who is passionate about experimental storytelling. Follow her at @nichelle\_writes  
 * Chandlor Henderson is a first-year journalism student focusing on inequality. [https\://www\.linkedin.com/in/chandlor-henderson/](https://www.linkedin.com/in/chandlor-henderson/)  
 * Qianshan Weng is a first-year journalism student who shoots photos and videos. His first name is pronounced like “chien-shan.”  
