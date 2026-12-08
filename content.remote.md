@@ -159,6 +159,12 @@ style: border-top: 2px solid #D3D3D3; border-bottom: 2px solid #D3D3D3; padding:
 
 The shorelines of Alameda and Contra Costa counties are home to tidal marshes, wetlands and recreational parks that provide habitats for migratory birds, fish and other wildlife.
 
+Along Richmond’s shoreline, the tidal marshes and mudflats provide habitat for native species such as the California black rail, red knot and federally endangered California Ridgway’s rail.
+
+In West Oakland, the Middle Harbor Basin serves as an ecological reserve for marine species, including Dungeness crab, Pacific herring and anchovies. The shoreline also provides feeding grounds for California least terns and brown pelicans.
+
+Coal dust released from uncovered trains could settle on marsh vegetation, enter waterways and accumulate in marine sediment, potentially affecting the habitats and food sources these species rely on.
+
 ```html
 size: text
 caption: Interview with the station manager.
@@ -166,16 +172,23 @@ caption: Interview with the station manager.
 <iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 ```
 
-Along Richmond’s shoreline, the tidal marshes and mudflats provide habitat for native species such as the California black rail, red knot and federally endangered California Ridgway’s rail.
+**MIDDLE HARBOR VOX POP**
 
-In West Oakland, the Middle Harbor Basin serves as an ecological reserve for marine species, including Dungeness crab, Pacific herring and anchovies. The shoreline also provides feeding grounds for California least terns and brown pelicans.
+```html
+size: text
+caption: Interview with the station manager.
+
+<iframe width="300" height="125" src="https://www.youtube.com/embed/TfmyO7R_xrY?si=N1q0uGtSUq0heKPc" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+```
+
+\#\#Text Here on Climate\#\#&nbsp;
 
 ```js
 size: text
 <div style="min-height:350px" id="datawrapper-vis-zG99V"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/zG99V/embed.js" charset="utf-8" data-target="#datawrapper-vis-zG99V"></script><noscript><img src="https://datawrapper.dwcdn.net/zG99V/full.png" alt="What does California use for its electricity? (Area Chart)" /></noscript></div>
 ```
 
-Coal dust released from uncovered trains could settle on marsh vegetation, enter waterways and accumulate in marine sediment, potentially affecting the habitats and food sources these species rely on.
+\#\#Text Here on Climate\#\#&nbsp;
 
 ```js
 size: text
