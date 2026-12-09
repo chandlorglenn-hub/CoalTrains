@@ -117,8 +117,6 @@ The application process of the West Coal Terminal is complicated. Multiple agenc
 
 <iframe width="400" height="225" src="https://www.youtube.com/embed/gikbfhiSOus" title="YouTube video" frameborder="0" allowfullscreen></iframe>
 
-<p style="font-size:0.95rem; color:#6b6b6b;">Vox Pop: Environment and Cimate</p>
-
 
 ```
 
@@ -173,10 +171,7 @@ Coal dust released from uncovered trains could settle on marsh vegetation, enter
 ```html
 
 
-<iframe width="400" height="225" src="https://www.youtube.com/embed/S4tIhxvMgRM" title="YouTube video" frameborder="0" allowfullscreen></iframe>
-
-
-<p style="font-size:0.95rem; color:#6b6b6b;">Vox Pop: Environment and Climate</p>
+<iframe width="400" height="225" src="https://www.youtube.com/embed/S4tIhxvMgRM" title="Environment and climate at Middle Harbor Shoreline" frameborder="0" allowfullscreen></iframe>
 
 
 ```
