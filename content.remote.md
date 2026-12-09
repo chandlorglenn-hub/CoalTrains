@@ -253,7 +253,7 @@ credit: Photo by Qianshan Weng
 
 **Autobiographies**
 
-* Emily Tenorio Molina is a second-year journalism studcapent, building a platform for bilingual reporting in the Bay Area. Follow her at @emily\_tenorio\_molina  
+* Emily Tenorio Molina is a second-year journalism student, building a platform for bilingual reporting in the Bay Area. Follow her at @emily\_tenorio\_molina  
 * Nichelle Wong is a first-year multimedia journalism student and creative writer who is passionate about experimental storytelling. Follow her at @nichelle\_writes  
 * Chandlor Henderson is a first-year journalism student focusing on inequality. [https\://www\.linkedin.com/in/chandlor-henderson/](https://www.linkedin.com/in/chandlor-henderson/)  
 * Qianshan Weng is a first-year journalism student who shoots photos and videos. His first name is pronounced like “chien-shan.”  
